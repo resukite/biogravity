@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:57:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:11:14 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>$\mathsf{AC}^0 \not\subseteq: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics</link>
+      <guid isPermaLink="true">https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics</guid>
+      <pubDate>Sat, 28 Nov 2026 19:11:10 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>$\mathsf{AC}^0 \not\subseteq: New Evidence in Quantum &amp; Physics: We prove $\mathsf{AC}^0 \not\subseteq \mathsf{BQAC}^0/\mathsf{qpoly}$ in the single-copy, single-output model via an explicit $\mathsf{P}$-uniform family of linear-size monotone depth-2 CNFs. Every $\mathsf{QAC}^0$ circuit with arbitrary quantum advice achieves only an inverse-polynomial worst-case advantage over random guessing on this family. Published via arXiv Open Science Wire (https://arxiv.org/abs/2611.34803v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Monotonic probes of asymmetry and robustness of the: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/monotonic-probes-of-asymmetry-and-robustness-of-the-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/monotonic-probes-of-asymmetry-and-robustness-of-the-new-evidence</guid>
+      <pubDate>Sat, 28 Nov 2026 19:11:10 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Monotonic probes of asymmetry and robustness of the: New Evidence in Quantum &amp; Physics: Entanglement asymmetry has emerged as a powerful probe of symmetry restoration and the quantum Mpemba effect. However, its conventional Rényi generalizations, defined as differences of Rényi entropies, are not monotones in the resource-theoretic sense. Published via arXiv Open Science Wire (https://arxiv.org/abs/2611.34853v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>State convertibility in quantum-state texture from a: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/state-convertibility-in-quantum-state-texture-from-a-new</link>

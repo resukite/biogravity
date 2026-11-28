@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:11:10.975Z</news:publication_date>
+      <news:title>$\mathsf{AC}^0 \not\subseteq: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/monotonic-probes-of-asymmetry-and-robustness-of-the-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:11:10.958Z</news:publication_date>
+      <news:title>Monotonic probes of asymmetry and robustness of the: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/state-convertibility-in-quantum-state-texture-from-a-new</loc>
     <news:news>
       <news:publication>
