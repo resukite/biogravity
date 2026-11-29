@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:05:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:35:53 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Periapsis: A Comprehensive Orbital Fitting Package: New Evidence in Space &amp; Astronomy</title>
+      <link>https://biogravity.space/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence</guid>
+      <pubDate>Sun, 29 Nov 2026 19:35:48 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Periapsis: A Comprehensive Orbital Fitting Package: New Evidence in Space &amp; Astronomy: We introduce a new Python package \texttt{periapsis}, which computes posterior distributions for a variety of orbital parameters given astrometric and/or radial velocity data. \texttt{periapsis} returns posterior distributions and a variety of statistics assessing convergence and fit metrics as well as plotting capabilities for visualizing the orbital systems. Published via arXiv Open Science Wire (https://arxiv.org/abs/2611.34753v1).</description>
+      <category>Space &amp; Astronomy</category>
+    </item>
+    <item>
+      <title>Fewer Parameters, Longer Runtimes: The Wall-Clock Cost: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/fewer-parameters-longer-runtimes-the-wall-clock-cost-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/fewer-parameters-longer-runtimes-the-wall-clock-cost-new</guid>
+      <pubDate>Sun, 29 Nov 2026 19:35:48 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Fewer Parameters, Longer Runtimes: The Wall-Clock Cost: New Evidence in Quantum &amp; Physics: While hybrid quantum-classical physics-informed neural networks (QCPINNs) are often described as efficient because they have fewer trainable parameters than classical PINNs, parameter count does not measure wall-clock cost. To examine this gap on a one-dimensional seawater temperature diffusion benchmark, with the quantum circuits simulated on a CPU, we time the four cumulative stages a PINN needs (the forward pass, the first- and second-order input gradients, and the PDE-loss parameter gradient) for a classical PINN, four hybrid configurations that differ in qubit count and circuit depth, and size-matched classical controls that share the hybrids&apos; classical layers. Published via arXiv Open Science Wire (https://arxiv.org/abs/2611.34755v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Integrable Lie-Trotter-Suzuki decomposition for: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in</link>

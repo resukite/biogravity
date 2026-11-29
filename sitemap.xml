@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=3204814913</image:loc>
+      <image:title>Periapsis: A Comprehensive Orbital Fitting Package: New Evidence in Space &amp; Astronomy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/fewer-parameters-longer-runtimes-the-wall-clock-cost-new</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=7877167587</image:loc>
+      <image:title>Fewer Parameters, Longer Runtimes: The Wall-Clock Cost: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>

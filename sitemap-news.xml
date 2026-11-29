@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:35:48.851Z</news:publication_date>
+      <news:title>Periapsis: A Comprehensive Orbital Fitting Package: New Evidence in Space &amp; Astronomy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/fewer-parameters-longer-runtimes-the-wall-clock-cost-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:35:48.832Z</news:publication_date>
+      <news:title>Fewer Parameters, Longer Runtimes: The Wall-Clock Cost: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in</loc>
     <news:news>
       <news:publication>
