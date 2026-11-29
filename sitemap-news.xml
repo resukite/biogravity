@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:43:33.470Z</news:publication_date>
+      <news:title>Bayesian Approach to Prioritizing the Follow-Up of: New Evidence in Earth &amp; Geology</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/monotone-crossing-lattices-for-exact-binary-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:43:33.450Z</news:publication_date>
+      <news:title>Monotone Crossing Lattices for Exact Binary: New Evidence in Biophysics &amp; Genomics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics</loc>
     <news:news>
       <news:publication>

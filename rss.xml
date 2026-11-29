@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:43:38 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bayesian Approach to Prioritizing the Follow-Up of: New Evidence in Earth &amp; Geology</title>
+      <link>https://biogravity.space/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence</guid>
+      <pubDate>Sun, 29 Nov 2026 01:43:33 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Bayesian Approach to Prioritizing the Follow-Up of: New Evidence in Earth &amp; Geology: We present pneo, a Bayesian classifier that computes the probability that a single-night tracklet belongs to a near-Earth object (NEO), using only its sky position, angular motion, and apparent magnitude. A tracklet does not determine the object&apos;s distance or radial velocity, so pneo integrates a model of the Solar System&apos;s small-body populations over all bound orbits consistent with it. Published via arXiv Open Science Wire (https://arxiv.org/abs/2611.34790v1).</description>
+      <category>Earth &amp; Geology</category>
+    </item>
+    <item>
+      <title>Monotone Crossing Lattices for Exact Binary: New Evidence in Biophysics &amp; Genomics</title>
+      <link>https://biogravity.space/news/monotone-crossing-lattices-for-exact-binary-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/monotone-crossing-lattices-for-exact-binary-new-evidence-in</guid>
+      <pubDate>Sun, 29 Nov 2026 01:43:33 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Monotone Crossing Lattices for Exact Binary: New Evidence in Biophysics &amp; Genomics: Programmable Rydberg-atom arrays realize maximum-weight independent set encoding on unit-disk graphs under the ideal blockade model, but embedding nonlocal interactions requires auxiliary atoms and limits the size of tractable instances. We introduce a four-state unit-disk crossing cell that couples directly to adjacent cells, with interfaces enforcing one-sided propagation: along occupied paths directed away from the diagonal, copy bits are nondecreasing. Published via arXiv Open Science Wire (https://arxiv.org/abs/2611.34792v1).</description>
+      <category>Biophysics &amp; Genomics</category>
+    </item>
     <item>
       <title>$\mathsf{AC}^0 \not\subseteq: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics</link>
