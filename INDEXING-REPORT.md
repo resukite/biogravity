@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Sat, 28 Nov 2026 10:59:12 GMT  
-> **Total Canonical Pages**: 235  
-> **Google Indexation Progress**: **47.7%** (112 indexed / 123 in queue)  
+> **Automated Cloud Run**: Sun, 29 Nov 2026 11:07:35 GMT  
+> **Total Canonical Pages**: 241  
+> **Google Indexation Progress**: **46.5%** (112 indexed / 129 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 123 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 129 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,12 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in`](https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-29 |
+| [`/news/rugosity-as-a-measurement-induced-relative-entropy-new-evidence`](https://biogravity.space/news/rugosity-as-a-measurement-induced-relative-entropy-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-29 |
+| [`/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence`](https://biogravity.space/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-29 |
+| [`/news/monotone-crossing-lattices-for-exact-binary-new-evidence-in`](https://biogravity.space/news/monotone-crossing-lattices-for-exact-binary-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-29 |
+| [`/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics`](https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-29 |
+| [`/news/monotonic-probes-of-asymmetry-and-robustness-of-the-new-evidence`](https://biogravity.space/news/monotonic-probes-of-asymmetry-and-robustness-of-the-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-29 |
 | [`/news/state-convertibility-in-quantum-state-texture-from-a-new`](https://biogravity.space/news/state-convertibility-in-quantum-state-texture-from-a-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-28 |
 | [`/news/oxygen-cold-trap-in-protoplanetary-discs-new-evidence-in-space`](https://biogravity.space/news/oxygen-cold-trap-in-protoplanetary-discs-new-evidence-in-space) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-28 |
 | [`/news/simultaneous-computation-of-multiple-excited-states-new-evidence`](https://biogravity.space/news/simultaneous-computation-of-multiple-excited-states-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-28 |

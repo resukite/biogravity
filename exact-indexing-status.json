@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T10:59:12.710Z",
-  "totalUrls": 235,
+  "updatedAt": "2026-11-29T11:07:35.910Z",
+  "totalUrls": 241,
   "indexedCount": 112,
-  "notIndexedCount": 123,
-  "indexedPercentage": "47.7%",
-  "pushedToIndexingCount": 123,
+  "notIndexedCount": 129,
+  "indexedPercentage": "46.5%",
+  "pushedToIndexingCount": 129,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-29T11:07:35.233Z"
+    },
+    {
+      "url": "https://biogravity.space/news/rugosity-as-a-measurement-induced-relative-entropy-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-29T11:07:35.233Z"
+    },
+    {
+      "url": "https://biogravity.space/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-29T11:07:35.233Z"
+    },
+    {
+      "url": "https://biogravity.space/news/monotone-crossing-lattices-for-exact-binary-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-29T11:07:35.233Z"
+    },
+    {
+      "url": "https://biogravity.space/news/mathsf-ac-0-not-subseteq-new-evidence-in-quantum-physics",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-29T11:07:35.233Z"
+    },
+    {
+      "url": "https://biogravity.space/news/monotonic-probes-of-asymmetry-and-robustness-of-the-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-29T11:07:35.233Z"
     },
     {
       "url": "https://biogravity.space/news/state-convertibility-in-quantum-state-texture-from-a-new",
