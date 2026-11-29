@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T11:05:40.012Z</news:publication_date>
+      <news:title>Integrable Lie-Trotter-Suzuki decomposition for: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/rugosity-as-a-measurement-induced-relative-entropy-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T11:05:39.995Z</news:publication_date>
+      <news:title>Rugosity as a measurement-induced relative entropy: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/bayesian-approach-to-prioritizing-the-follow-up-of-new-evidence</loc>
     <news:news>
       <news:publication>
