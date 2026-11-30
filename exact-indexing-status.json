@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T11:07:35.910Z",
-  "totalUrls": 241,
+  "updatedAt": "2026-11-30T12:30:15.399Z",
+  "totalUrls": 245,
   "indexedCount": 112,
-  "notIndexedCount": 129,
-  "indexedPercentage": "46.5%",
-  "pushedToIndexingCount": 129,
+  "notIndexedCount": 133,
+  "indexedPercentage": "45.7%",
+  "pushedToIndexingCount": 133,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,30 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/entanglement-oscillations-from-flavour-coherence-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-30T12:30:14.661Z"
+    },
+    {
+      "url": "https://biogravity.space/news/replica-based-holographic-measurement-schemes-for-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-30T12:30:14.661Z"
+    },
+    {
+      "url": "https://biogravity.space/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-30T12:30:14.661Z"
+    },
+    {
+      "url": "https://biogravity.space/news/fewer-parameters-longer-runtimes-the-wall-clock-cost-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-11-30T12:30:14.661Z"
     },
     {
       "url": "https://biogravity.space/news/integrable-lie-trotter-suzuki-decomposition-for-new-evidence-in",
