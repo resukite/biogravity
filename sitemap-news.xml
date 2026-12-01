@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/full-eigenstate-thermalization-in-all-to-all-majorana-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:15:18.898Z</news:publication_date>
+      <news:title>Full Eigenstate Thermalization in all-to-all Majorana: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/machine-learning-model-to-predict-proper-orbital-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:15:18.880Z</news:publication_date>
+      <news:title>Machine learning model to predict proper orbital: New Evidence in Space &amp; Astronomy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/entanglement-oscillations-from-flavour-coherence-new-evidence-in</loc>
     <news:news>
       <news:publication>
