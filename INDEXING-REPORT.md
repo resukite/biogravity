@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Mon, 30 Nov 2026 12:30:15 GMT  
-> **Total Canonical Pages**: 245  
-> **Google Indexation Progress**: **45.7%** (112 indexed / 133 in queue)  
+> **Automated Cloud Run**: Tue, 01 Dec 2026 20:02:36 GMT  
+> **Total Canonical Pages**: 247  
+> **Google Indexation Progress**: **45.3%** (112 indexed / 135 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 133 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 135 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,8 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/full-eigenstate-thermalization-in-all-to-all-majorana-new`](https://biogravity.space/news/full-eigenstate-thermalization-in-all-to-all-majorana-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-01 |
+| [`/news/machine-learning-model-to-predict-proper-orbital-new-evidence-in`](https://biogravity.space/news/machine-learning-model-to-predict-proper-orbital-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-01 |
 | [`/news/entanglement-oscillations-from-flavour-coherence-new-evidence-in`](https://biogravity.space/news/entanglement-oscillations-from-flavour-coherence-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-30 |
 | [`/news/replica-based-holographic-measurement-schemes-for-new-evidence`](https://biogravity.space/news/replica-based-holographic-measurement-schemes-for-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-30 |
 | [`/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence`](https://biogravity.space/news/periapsis-a-comprehensive-orbital-fitting-package-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-30 |
