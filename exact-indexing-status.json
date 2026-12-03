@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T20:02:36.681Z",
-  "totalUrls": 247,
+  "updatedAt": "2026-12-03T01:11:39.151Z",
+  "totalUrls": 249,
   "indexedCount": 112,
-  "notIndexedCount": 135,
-  "indexedPercentage": "45.3%",
-  "pushedToIndexingCount": 135,
+  "notIndexedCount": 137,
+  "indexedPercentage": "45.0%",
+  "pushedToIndexingCount": 137,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,18 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-03T01:11:37.890Z"
+    },
+    {
+      "url": "https://biogravity.space/news/understanding-how-island-connectivity-effects-lineage-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-03T01:11:37.890Z"
     },
     {
       "url": "https://biogravity.space/news/full-eigenstate-thermalization-in-all-to-all-majorana-new",

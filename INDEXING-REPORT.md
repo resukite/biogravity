@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Tue, 01 Dec 2026 20:02:36 GMT  
-> **Total Canonical Pages**: 247  
-> **Google Indexation Progress**: **45.3%** (112 indexed / 135 in queue)  
+> **Automated Cloud Run**: Thu, 03 Dec 2026 01:11:39 GMT  
+> **Total Canonical Pages**: 249  
+> **Google Indexation Progress**: **45.0%** (112 indexed / 137 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 135 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 137 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,8 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence`](https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-03 |
+| [`/news/understanding-how-island-connectivity-effects-lineage-new`](https://biogravity.space/news/understanding-how-island-connectivity-effects-lineage-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-03 |
 | [`/news/full-eigenstate-thermalization-in-all-to-all-majorana-new`](https://biogravity.space/news/full-eigenstate-thermalization-in-all-to-all-majorana-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-01 |
 | [`/news/machine-learning-model-to-predict-proper-orbital-new-evidence-in`](https://biogravity.space/news/machine-learning-model-to-predict-proper-orbital-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-01 |
 | [`/news/entanglement-oscillations-from-flavour-coherence-new-evidence-in`](https://biogravity.space/news/entanglement-oscillations-from-flavour-coherence-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-11-30 |
