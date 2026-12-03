@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:30:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:09:29 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Thermodynamic limits of a quasi-polynomial quantum: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence</guid>
+      <pubDate>Thu, 03 Dec 2026 01:09:24 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Thermodynamic limits of a quasi-polynomial quantum: New Evidence in Quantum &amp; Physics: Recently, Anthropic released a quantum algorithm with quasi-polynomial running time for integral and module lattices, which underlie several post-quantum cryptography schemes, including ML-KEM. However, asymptotic complexity does not settle whether an algorithm can be executed physically. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.02416v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Understanding how Island Connectivity Effects Lineage: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/understanding-how-island-connectivity-effects-lineage-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/understanding-how-island-connectivity-effects-lineage-new</guid>
+      <pubDate>Thu, 03 Dec 2026 01:09:24 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Understanding how Island Connectivity Effects Lineage: New Evidence in Quantum &amp; Physics: Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.02426v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Full Eigenstate Thermalization in all-to-all Majorana: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/full-eigenstate-thermalization-in-all-to-all-majorana-new</link>

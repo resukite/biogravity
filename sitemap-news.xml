@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T01:09:24.545Z</news:publication_date>
+      <news:title>Thermodynamic limits of a quasi-polynomial quantum: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/understanding-how-island-connectivity-effects-lineage-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T01:09:24.525Z</news:publication_date>
+      <news:title>Understanding how Island Connectivity Effects Lineage: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/full-eigenstate-thermalization-in-all-to-all-majorana-new</loc>
     <news:news>
       <news:publication>
