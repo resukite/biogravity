@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T01:11:39.151Z",
-  "totalUrls": 249,
+  "updatedAt": "2026-12-04T03:39:16.251Z",
+  "totalUrls": 251,
   "indexedCount": 112,
-  "notIndexedCount": 137,
-  "indexedPercentage": "45.0%",
-  "pushedToIndexingCount": 137,
+  "notIndexedCount": 139,
+  "indexedPercentage": "44.6%",
+  "pushedToIndexingCount": 139,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,18 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/crucial-role-of-hyperfine-resolution-in-electronic-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-04T03:39:15.393Z"
+    },
+    {
+      "url": "https://biogravity.space/news/reading-orientation-from-quantum-subspace-encodings-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-04T03:39:15.393Z"
     },
     {
       "url": "https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence",
