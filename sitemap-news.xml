@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/low-entanglement-tensor-network-reservoir-computing-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:07:02.682Z</news:publication_date>
+      <news:title>Low-entanglement tensor-network reservoir computing: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/polaron-quantum-zeno-effect-and-many-body-entanglement-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:07:02.667Z</news:publication_date>
+      <news:title>Polaron quantum Zeno effect and many-body entanglement: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/crucial-role-of-hyperfine-resolution-in-electronic-new-evidence</loc>
     <news:news>
       <news:publication>

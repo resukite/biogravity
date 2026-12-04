@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:38:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:07:06 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Low-entanglement tensor-network reservoir computing: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/low-entanglement-tensor-network-reservoir-computing-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/low-entanglement-tensor-network-reservoir-computing-new-evidence</guid>
+      <pubDate>Fri, 04 Dec 2026 14:07:02 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Low-entanglement tensor-network reservoir computing: New Evidence in Quantum &amp; Physics: We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06309v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Polaron quantum Zeno effect and many-body entanglement: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/polaron-quantum-zeno-effect-and-many-body-entanglement-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/polaron-quantum-zeno-effect-and-many-body-entanglement-new</guid>
+      <pubDate>Fri, 04 Dec 2026 14:07:02 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Polaron quantum Zeno effect and many-body entanglement: New Evidence in Quantum &amp; Physics: Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06317v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Crucial Role of Hyperfine Resolution in Electronic: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/crucial-role-of-hyperfine-resolution-in-electronic-new-evidence</link>
