@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:07:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:13:50 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Compressibility of randomized quantum measurement: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/compressibility-of-randomized-quantum-measurement-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/compressibility-of-randomized-quantum-measurement-new-evidence</guid>
+      <pubDate>Fri, 04 Dec 2026 22:13:44 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Compressibility of randomized quantum measurement: New Evidence in Quantum &amp; Physics: Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06300v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Multi-circuit learning of a differentiable noise model: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/multi-circuit-learning-of-a-differentiable-noise-model-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/multi-circuit-learning-of-a-differentiable-noise-model-new</guid>
+      <pubDate>Fri, 04 Dec 2026 22:13:44 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Multi-circuit learning of a differentiable noise model: New Evidence in Quantum &amp; Physics: We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06305v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Low-entanglement tensor-network reservoir computing: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/low-entanglement-tensor-network-reservoir-computing-new-evidence</link>
