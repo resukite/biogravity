@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Fri, 04 Dec 2026 03:39:16 GMT  
-> **Total Canonical Pages**: 251  
-> **Google Indexation Progress**: **44.6%** (112 indexed / 139 in queue)  
+> **Automated Cloud Run**: Sat, 05 Dec 2026 11:16:41 GMT  
+> **Total Canonical Pages**: 257  
+> **Google Indexation Progress**: **43.6%** (112 indexed / 145 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 139 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 145 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,12 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/gaia-dr4-reveals-the-coplanarity-of-giant-planet-pairs-new`](https://biogravity.space/news/gaia-dr4-reveals-the-coplanarity-of-giant-planet-pairs-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
+| [`/news/tensor-is-all-you-need-resolving-quantum-field-theory-new`](https://biogravity.space/news/tensor-is-all-you-need-resolving-quantum-field-theory-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
+| [`/news/compressibility-of-randomized-quantum-measurement-new-evidence`](https://biogravity.space/news/compressibility-of-randomized-quantum-measurement-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
+| [`/news/multi-circuit-learning-of-a-differentiable-noise-model-new`](https://biogravity.space/news/multi-circuit-learning-of-a-differentiable-noise-model-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
+| [`/news/low-entanglement-tensor-network-reservoir-computing-new-evidence`](https://biogravity.space/news/low-entanglement-tensor-network-reservoir-computing-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
+| [`/news/polaron-quantum-zeno-effect-and-many-body-entanglement-new`](https://biogravity.space/news/polaron-quantum-zeno-effect-and-many-body-entanglement-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
 | [`/news/crucial-role-of-hyperfine-resolution-in-electronic-new-evidence`](https://biogravity.space/news/crucial-role-of-hyperfine-resolution-in-electronic-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-04 |
 | [`/news/reading-orientation-from-quantum-subspace-encodings-new-evidence`](https://biogravity.space/news/reading-orientation-from-quantum-subspace-encodings-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-04 |
 | [`/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence`](https://biogravity.space/news/thermodynamic-limits-of-a-quasi-polynomial-quantum-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-03 |
