@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=15330494429</image:loc>
+      <image:title>Neglecting mesoscale emission plumes underestimates: New Evidence in Biophysics &amp; Genomics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/cls-gaia-ii-mutual-inclinations-of-giant-planets-new-evidence-in</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=1339708854</image:loc>
+      <image:title>CLS-Gaia. II. Mutual Inclinations of Giant Planets: New Evidence in Space &amp; Astronomy</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/local-ground-state-stability-under-distant-new-evidence-in</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
