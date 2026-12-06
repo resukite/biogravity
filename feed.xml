@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:22:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:44:42 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>General theory and precision limits of quasi-Hermitian: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/general-theory-and-precision-limits-of-quasi-hermitian-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/general-theory-and-precision-limits-of-quasi-hermitian-new</guid>
+      <pubDate>Sun, 06 Dec 2026 14:44:36 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>General theory and precision limits of quasi-Hermitian: New Evidence in Quantum &amp; Physics: Quasi-Hermitian Hamiltonians, which are self-adjoint with respect to a positive-definite metric, have been proposed for quantum sensing. In this work, we show that two laboratory realizations compatible with a given quasi-Hermitian Hamiltonian and metric operator can differ in estimation precision because their physical Hamiltonians may respond differently to changes in the unknown parameter being estimated. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06224v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Interpretability in Quantum Machine Learning: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/interpretability-in-quantum-machine-learning-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/interpretability-in-quantum-machine-learning-new-evidence-in</guid>
+      <pubDate>Sun, 06 Dec 2026 14:44:36 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Interpretability in Quantum Machine Learning: New Evidence in Quantum &amp; Physics: Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06245v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Conservative scheme for the Nernst-Planck-Poisson: New Evidence in Space &amp; Astronomy</title>
       <link>https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence</link>
