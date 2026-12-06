@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:22:46.610Z</news:publication_date>
+      <news:title>Conservative scheme for the Nernst-Planck-Poisson: New Evidence in Space &amp; Astronomy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/sampling-from-pauli-representations-of-quantum-states-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:22:46.595Z</news:publication_date>
+      <news:title>Sampling from Pauli Representations of Quantum States: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence</loc>
     <news:news>
       <news:publication>

@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:02:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:22:50 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Conservative scheme for the Nernst-Planck-Poisson: New Evidence in Space &amp; Astronomy</title>
+      <link>https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence</guid>
+      <pubDate>Sun, 06 Dec 2026 04:22:46 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Conservative scheme for the Nernst-Planck-Poisson: New Evidence in Space &amp; Astronomy: In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in the intracellular and extracellular environment (potassium, organic anions, sodium, and chlorine) and corresponding electrical potential. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06250v1).</description>
+      <category>Space &amp; Astronomy</category>
+    </item>
+    <item>
+      <title>Sampling from Pauli Representations of Quantum States: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/sampling-from-pauli-representations-of-quantum-states-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/sampling-from-pauli-representations-of-quantum-states-new</guid>
+      <pubDate>Sun, 06 Dec 2026 04:22:46 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Sampling from Pauli Representations of Quantum States: New Evidence in Quantum &amp; Physics: Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical representation of the quantum state can still produce accurate samples. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06260v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Neglecting mesoscale emission plumes underestimates: New Evidence in Biophysics &amp; Genomics</title>
       <link>https://biogravity.space/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence</link>
