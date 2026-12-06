@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Sat, 05 Dec 2026 11:16:41 GMT  
-> **Total Canonical Pages**: 257  
-> **Google Indexation Progress**: **43.6%** (112 indexed / 145 in queue)  
+> **Automated Cloud Run**: Sun, 06 Dec 2026 11:01:45 GMT  
+> **Total Canonical Pages**: 263  
+> **Google Indexation Progress**: **42.6%** (112 indexed / 151 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 145 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 151 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,12 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence`](https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
+| [`/news/sampling-from-pauli-representations-of-quantum-states-new`](https://biogravity.space/news/sampling-from-pauli-representations-of-quantum-states-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
+| [`/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence`](https://biogravity.space/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
+| [`/news/cls-gaia-ii-mutual-inclinations-of-giant-planets-new-evidence-in`](https://biogravity.space/news/cls-gaia-ii-mutual-inclinations-of-giant-planets-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
+| [`/news/local-ground-state-stability-under-distant-new-evidence-in`](https://biogravity.space/news/local-ground-state-stability-under-distant-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
+| [`/news/universality-of-entanglement-purification-new-evidence-in`](https://biogravity.space/news/universality-of-entanglement-purification-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
 | [`/news/gaia-dr4-reveals-the-coplanarity-of-giant-planet-pairs-new`](https://biogravity.space/news/gaia-dr4-reveals-the-coplanarity-of-giant-planet-pairs-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
 | [`/news/tensor-is-all-you-need-resolving-quantum-field-theory-new`](https://biogravity.space/news/tensor-is-all-you-need-resolving-quantum-field-theory-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
 | [`/news/compressibility-of-randomized-quantum-measurement-new-evidence`](https://biogravity.space/news/compressibility-of-randomized-quantum-measurement-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-05 |
