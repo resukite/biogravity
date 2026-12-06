@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:44:42 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:07:11 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shallow quantum circuits beat prime modular circuits: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/shallow-quantum-circuits-beat-prime-modular-circuits-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/shallow-quantum-circuits-beat-prime-modular-circuits-new</guid>
+      <pubDate>Sun, 06 Dec 2026 22:07:05 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Shallow quantum circuits beat prime modular circuits: New Evidence in Quantum &amp; Physics: Constant-depth quantum circuits can exhibit remarkable computational power on tasks with many output bits, despite using only a few layers of gates. This makes them both a natural model for near-term quantum hardware and a setting for studying what quantum computation can achieve with limited resources. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06204v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Quantum displacement sensing with a superconducting: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/quantum-displacement-sensing-with-a-superconducting-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/quantum-displacement-sensing-with-a-superconducting-new-evidence</guid>
+      <pubDate>Sun, 06 Dec 2026 22:07:05 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Quantum displacement sensing with a superconducting: New Evidence in Quantum &amp; Physics: At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that assume the sensor is initialized in a pure state and is not coupled to a thermal bath during sensing. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.06205v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>General theory and precision limits of quasi-Hermitian: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/general-theory-and-precision-limits-of-quasi-hermitian-new</link>
