@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T11:01:45.038Z",
-  "totalUrls": 263,
+  "updatedAt": "2026-12-07T12:15:46.649Z",
+  "totalUrls": 269,
   "indexedCount": 112,
-  "notIndexedCount": 151,
-  "indexedPercentage": "42.6%",
-  "pushedToIndexingCount": 151,
+  "notIndexedCount": 157,
+  "indexedPercentage": "41.6%",
+  "pushedToIndexingCount": 157,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/rapid-solidification-of-the-mushy-magma-ocean-traps-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-07T12:15:45.888Z"
+    },
+    {
+      "url": "https://biogravity.space/news/integrable-landau-zener-hamiltonians-of-majorana-fermions-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-07T12:15:45.888Z"
+    },
+    {
+      "url": "https://biogravity.space/news/shallow-quantum-circuits-beat-prime-modular-circuits-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-07T12:15:45.888Z"
+    },
+    {
+      "url": "https://biogravity.space/news/quantum-displacement-sensing-with-a-superconducting-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-07T12:15:45.888Z"
+    },
+    {
+      "url": "https://biogravity.space/news/general-theory-and-precision-limits-of-quasi-hermitian-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-07T12:15:45.888Z"
+    },
+    {
+      "url": "https://biogravity.space/news/interpretability-in-quantum-machine-learning-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-07T12:15:45.888Z"
     },
     {
       "url": "https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence",

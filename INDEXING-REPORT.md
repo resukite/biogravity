@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Sun, 06 Dec 2026 11:01:45 GMT  
-> **Total Canonical Pages**: 263  
-> **Google Indexation Progress**: **42.6%** (112 indexed / 151 in queue)  
+> **Automated Cloud Run**: Mon, 07 Dec 2026 12:15:46 GMT  
+> **Total Canonical Pages**: 269  
+> **Google Indexation Progress**: **41.6%** (112 indexed / 157 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 151 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 157 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,12 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/rapid-solidification-of-the-mushy-magma-ocean-traps-new-evidence`](https://biogravity.space/news/rapid-solidification-of-the-mushy-magma-ocean-traps-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-07 |
+| [`/news/integrable-landau-zener-hamiltonians-of-majorana-fermions-new`](https://biogravity.space/news/integrable-landau-zener-hamiltonians-of-majorana-fermions-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-07 |
+| [`/news/shallow-quantum-circuits-beat-prime-modular-circuits-new`](https://biogravity.space/news/shallow-quantum-circuits-beat-prime-modular-circuits-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-07 |
+| [`/news/quantum-displacement-sensing-with-a-superconducting-new-evidence`](https://biogravity.space/news/quantum-displacement-sensing-with-a-superconducting-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-07 |
+| [`/news/general-theory-and-precision-limits-of-quasi-hermitian-new`](https://biogravity.space/news/general-theory-and-precision-limits-of-quasi-hermitian-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-07 |
+| [`/news/interpretability-in-quantum-machine-learning-new-evidence-in`](https://biogravity.space/news/interpretability-in-quantum-machine-learning-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-07 |
 | [`/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence`](https://biogravity.space/news/conservative-scheme-for-the-nernst-planck-poisson-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
 | [`/news/sampling-from-pauli-representations-of-quantum-states-new`](https://biogravity.space/news/sampling-from-pauli-representations-of-quantum-states-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
 | [`/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence`](https://biogravity.space/news/neglecting-mesoscale-emission-plumes-underestimates-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-06 |
