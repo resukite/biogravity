@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T12:15:46.649Z",
-  "totalUrls": 269,
+  "updatedAt": "2026-12-08T13:44:37.165Z",
+  "totalUrls": 273,
   "indexedCount": 112,
-  "notIndexedCount": 157,
-  "indexedPercentage": "41.6%",
-  "pushedToIndexingCount": 157,
+  "notIndexedCount": 161,
+  "indexedPercentage": "41.0%",
+  "pushedToIndexingCount": 161,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,30 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/selective-pulse-sequence-for-implementing-associative-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-08T13:44:36.553Z"
+    },
+    {
+      "url": "https://biogravity.space/news/coherent-and-incoherent-deformations-of-non-abelian-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-08T13:44:36.553Z"
+    },
+    {
+      "url": "https://biogravity.space/news/shoal-hundreds-of-docked-ligands-per-second-on-a-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-08T13:44:36.553Z"
+    },
+    {
+      "url": "https://biogravity.space/news/jwst-miri-coronagraph-discovers-an-inner-belt-in-the-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-08T13:44:36.553Z"
     },
     {
       "url": "https://biogravity.space/news/rapid-solidification-of-the-mushy-magma-ocean-traps-new-evidence",
