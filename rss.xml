@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:49:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:15:39 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Online Neural Postselection of Fault-Tolerant Quantum: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/online-neural-postselection-of-fault-tolerant-quantum-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/online-neural-postselection-of-fault-tolerant-quantum-new</guid>
+      <pubDate>Tue, 08 Dec 2026 17:15:34 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Online Neural Postselection of Fault-Tolerant Quantum: New Evidence in Quantum &amp; Physics: Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.11713v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Low-overhead quantum memories with higher-weight: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/low-overhead-quantum-memories-with-higher-weight-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/low-overhead-quantum-memories-with-higher-weight-new-evidence-in</guid>
+      <pubDate>Tue, 08 Dec 2026 17:15:34 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Low-overhead quantum memories with higher-weight: New Evidence in Quantum &amp; Physics: Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.11714v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Selective pulse sequence for implementing associative: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/selective-pulse-sequence-for-implementing-associative-new</link>
