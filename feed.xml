@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:56:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:41:34 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Belief Propagation for Tensor Networks: A Free Energy: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/belief-propagation-for-tensor-networks-a-free-energy-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/belief-propagation-for-tensor-networks-a-free-energy-new</guid>
+      <pubDate>Wed, 09 Dec 2026 15:41:30 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Belief Propagation for Tensor Networks: A Free Energy: New Evidence in Quantum &amp; Physics: Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\log Z$ associated with a tensor network. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.13693v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Quantum attacks on elliptic curve cryptography within: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/quantum-attacks-on-elliptic-curve-cryptography-within-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/quantum-attacks-on-elliptic-curve-cryptography-within-new</guid>
+      <pubDate>Wed, 09 Dec 2026 15:41:30 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Quantum attacks on elliptic curve cryptography within: New Evidence in Quantum &amp; Physics: Shor&apos;s algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\sim}\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.13694v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Uniform Average Mixing on Paths: Computer-Assisted: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/uniform-average-mixing-on-paths-computer-assisted-new-evidence</link>

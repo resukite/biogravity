@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/belief-propagation-for-tensor-networks-a-free-energy-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:41:30.937Z</news:publication_date>
+      <news:title>Belief Propagation for Tensor Networks: A Free Energy: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/quantum-attacks-on-elliptic-curve-cryptography-within-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:41:30.921Z</news:publication_date>
+      <news:title>Quantum attacks on elliptic curve cryptography within: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/uniform-average-mixing-on-paths-computer-assisted-new-evidence</loc>
     <news:news>
       <news:publication>
