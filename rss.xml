@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:15:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:56:11 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Uniform Average Mixing on Paths: Computer-Assisted: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/uniform-average-mixing-on-paths-computer-assisted-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/uniform-average-mixing-on-paths-computer-assisted-new-evidence</guid>
+      <pubDate>Wed, 09 Dec 2026 02:56:08 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Uniform Average Mixing on Paths: Computer-Assisted: New Evidence in Quantum &amp; Physics: Given a graph with adjacency matrix $A$, let $U(t)=e^{itA}$ denote its continuous-time quantum walk and let $M(t)=U(t)\circ\overline{U(t)}$ be the corresponding mixing matrix. Uniform average mixing (UAM) asks whether there exists a probability measure $μ$ on time such that $\int_{\mathbb{R}} M(t)\,dμ(t)=J/n$, where $J$ is the all-ones matrix. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.12347v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Pair-Consistent Differential Scheme for the Elastic: New Evidence in Advanced Physics &amp; Deep Science</title>
+      <link>https://biogravity.space/news/pair-consistent-differential-scheme-for-the-elastic-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/pair-consistent-differential-scheme-for-the-elastic-new-evidence</guid>
+      <pubDate>Wed, 09 Dec 2026 02:56:08 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Pair-Consistent Differential Scheme for the Elastic: New Evidence in Advanced Physics &amp; Deep Science: The differential scheme provides a convenient continuation of dilute composite mechanics to finite particle concentration, but its conventional form is exact only at first order in volume fraction. For rigid, perfectly bonded spheres, we construct a minimal modification that also reproduces the complete two-sphere coefficients of Chen and Acrivos. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.12366v1).</description>
+      <category>Advanced Physics &amp; Deep Science</category>
+    </item>
     <item>
       <title>Online Neural Postselection of Fault-Tolerant Quantum: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/online-neural-postselection-of-fault-tolerant-quantum-new</link>
