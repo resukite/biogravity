@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T13:44:37.165Z",
-  "totalUrls": 273,
+  "updatedAt": "2026-12-09T15:38:34.751Z",
+  "totalUrls": 277,
   "indexedCount": 112,
-  "notIndexedCount": 161,
-  "indexedPercentage": "41.0%",
-  "pushedToIndexingCount": 161,
+  "notIndexedCount": 165,
+  "indexedPercentage": "40.4%",
+  "pushedToIndexingCount": 165,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,30 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/uniform-average-mixing-on-paths-computer-assisted-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-09T15:38:34.376Z"
+    },
+    {
+      "url": "https://biogravity.space/news/pair-consistent-differential-scheme-for-the-elastic-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-09T15:38:34.376Z"
+    },
+    {
+      "url": "https://biogravity.space/news/online-neural-postselection-of-fault-tolerant-quantum-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-09T15:38:34.376Z"
+    },
+    {
+      "url": "https://biogravity.space/news/low-overhead-quantum-memories-with-higher-weight-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-09T15:38:34.376Z"
     },
     {
       "url": "https://biogravity.space/news/selective-pulse-sequence-for-implementing-associative-new",
