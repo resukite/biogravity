@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T15:38:34.751Z",
-  "totalUrls": 277,
+  "updatedAt": "2026-12-10T17:23:31.142Z",
+  "totalUrls": 281,
   "indexedCount": 112,
-  "notIndexedCount": 165,
-  "indexedPercentage": "40.4%",
-  "pushedToIndexingCount": 165,
+  "notIndexedCount": 169,
+  "indexedPercentage": "39.9%",
+  "pushedToIndexingCount": 169,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,30 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/how-squeezing-shapes-the-relations-between-heat-spin-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-10T17:23:30.472Z"
+    },
+    {
+      "url": "https://biogravity.space/news/excess-of-gaia-giant-planets-in-systems-of-small-inner-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-10T17:23:30.472Z"
+    },
+    {
+      "url": "https://biogravity.space/news/belief-propagation-for-tensor-networks-a-free-energy-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-10T17:23:30.472Z"
+    },
+    {
+      "url": "https://biogravity.space/news/quantum-attacks-on-elliptic-curve-cryptography-within-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-10T17:23:30.472Z"
     },
     {
       "url": "https://biogravity.space/news/uniform-average-mixing-on-paths-computer-assisted-new-evidence",
