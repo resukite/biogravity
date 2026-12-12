@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Fri, 11 Dec 2026 18:46:31 GMT  
-> **Total Canonical Pages**: 281  
-> **Google Indexation Progress**: **39.9%** (112 indexed / 169 in queue)  
+> **Automated Cloud Run**: Sat, 12 Dec 2026 17:28:08 GMT  
+> **Total Canonical Pages**: 283  
+> **Google Indexation Progress**: **39.6%** (112 indexed / 171 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 169 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 171 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,8 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/learning-electron-densities-for-quantum-informed-new-evidence-in`](https://biogravity.space/news/learning-electron-densities-for-quantum-informed-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-12 |
+| [`/news/nanocavity-enabled-anti-stokes-initialisation-of-new-evidence-in`](https://biogravity.space/news/nanocavity-enabled-anti-stokes-initialisation-of-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-12 |
 | [`/news/how-squeezing-shapes-the-relations-between-heat-spin-new`](https://biogravity.space/news/how-squeezing-shapes-the-relations-between-heat-spin-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-10 |
 | [`/news/excess-of-gaia-giant-planets-in-systems-of-small-inner-new`](https://biogravity.space/news/excess-of-gaia-giant-planets-in-systems-of-small-inner-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-10 |
 | [`/news/belief-propagation-for-tensor-networks-a-free-energy-new`](https://biogravity.space/news/belief-propagation-for-tensor-networks-a-free-energy-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-10 |

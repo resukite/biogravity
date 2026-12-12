@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T18:46:31.588Z",
-  "totalUrls": 281,
+  "updatedAt": "2026-12-12T17:28:08.914Z",
+  "totalUrls": 283,
   "indexedCount": 112,
-  "notIndexedCount": 169,
-  "indexedPercentage": "39.9%",
-  "pushedToIndexingCount": 169,
+  "notIndexedCount": 171,
+  "indexedPercentage": "39.6%",
+  "pushedToIndexingCount": 171,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,18 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/learning-electron-densities-for-quantum-informed-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-12T17:28:08.231Z"
+    },
+    {
+      "url": "https://biogravity.space/news/nanocavity-enabled-anti-stokes-initialisation-of-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-12T17:28:08.231Z"
     },
     {
       "url": "https://biogravity.space/news/how-squeezing-shapes-the-relations-between-heat-spin-new",
