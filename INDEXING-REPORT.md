@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Sat, 12 Dec 2026 17:28:08 GMT  
-> **Total Canonical Pages**: 283  
-> **Google Indexation Progress**: **39.6%** (112 indexed / 171 in queue)  
+> **Automated Cloud Run**: Sun, 13 Dec 2026 16:45:28 GMT  
+> **Total Canonical Pages**: 285  
+> **Google Indexation Progress**: **39.3%** (112 indexed / 173 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 171 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 173 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,8 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/how-pressure-bump-morphology-dictates-planet-formation-new`](https://biogravity.space/news/how-pressure-bump-morphology-dictates-planet-formation-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-13 |
+| [`/news/quantum-dynamics-of-repeated-gutzwiller-projection-new-evidence`](https://biogravity.space/news/quantum-dynamics-of-repeated-gutzwiller-projection-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-13 |
 | [`/news/learning-electron-densities-for-quantum-informed-new-evidence-in`](https://biogravity.space/news/learning-electron-densities-for-quantum-informed-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-12 |
 | [`/news/nanocavity-enabled-anti-stokes-initialisation-of-new-evidence-in`](https://biogravity.space/news/nanocavity-enabled-anti-stokes-initialisation-of-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-12 |
 | [`/news/how-squeezing-shapes-the-relations-between-heat-spin-new`](https://biogravity.space/news/how-squeezing-shapes-the-relations-between-heat-spin-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-10 |

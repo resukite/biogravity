@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T17:28:08.914Z",
-  "totalUrls": 283,
+  "updatedAt": "2026-12-13T16:45:28.811Z",
+  "totalUrls": 285,
   "indexedCount": 112,
-  "notIndexedCount": 171,
-  "indexedPercentage": "39.6%",
-  "pushedToIndexingCount": 171,
+  "notIndexedCount": 173,
+  "indexedPercentage": "39.3%",
+  "pushedToIndexingCount": 173,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,18 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/how-pressure-bump-morphology-dictates-planet-formation-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-13T16:45:27.604Z"
+    },
+    {
+      "url": "https://biogravity.space/news/quantum-dynamics-of-repeated-gutzwiller-projection-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-13T16:45:27.604Z"
     },
     {
       "url": "https://biogravity.space/news/learning-electron-densities-for-quantum-informed-new-evidence-in",
