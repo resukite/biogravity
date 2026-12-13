@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:22:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:27:22 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Optimal Verification of Graph States with Minimal: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/optimal-verification-of-graph-states-with-minimal-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/optimal-verification-of-graph-states-with-minimal-new-evidence</guid>
+      <pubDate>Sun, 13 Dec 2026 20:27:18 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Optimal Verification of Graph States with Minimal: New Evidence in Quantum &amp; Physics: Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.17315v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Efficient quantum Fourier transform over the symmetric: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/efficient-quantum-fourier-transform-over-the-symmetric-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/efficient-quantum-fourier-transform-over-the-symmetric-new</guid>
+      <pubDate>Sun, 13 Dec 2026 20:27:18 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Efficient quantum Fourier transform over the symmetric: New Evidence in Quantum &amp; Physics: We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.17325v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>How Pressure Bump Morphology Dictates Planet Formation: New Evidence in Space &amp; Astronomy</title>
       <link>https://biogravity.space/news/how-pressure-bump-morphology-dictates-planet-formation-new</link>
