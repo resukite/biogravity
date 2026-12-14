@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:27:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:13:07 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Optimal bounds on permutation-invariant quantum: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/optimal-bounds-on-permutation-invariant-quantum-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/optimal-bounds-on-permutation-invariant-quantum-new-evidence-in</guid>
+      <pubDate>Mon, 14 Dec 2026 09:13:01 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Optimal bounds on permutation-invariant quantum: New Evidence in Quantum &amp; Physics: We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes. For PI codes which encode a logical system of dimension $K$ into qudits of local dimension $q$ and correct $t$ deletions, we derive a lower bound on the blocklength in terms of all three parameters and prove the existence of PI codes whose blocklength is within a constant factor of this bound. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.19024v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Multifractality meets Quantum Designs: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/multifractality-meets-quantum-designs-new-evidence-in-quantum</link>
+      <guid isPermaLink="true">https://biogravity.space/news/multifractality-meets-quantum-designs-new-evidence-in-quantum</guid>
+      <pubDate>Mon, 14 Dec 2026 09:13:01 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Multifractality meets Quantum Designs: New Evidence in Quantum &amp; Physics: Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity. In this work, we ask whether multifractal (MF) states can be Haar-like, and show that the answer is controlled by their fractal dimensions $D_k$. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.19025v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Optimal Verification of Graph States with Minimal: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/optimal-verification-of-graph-states-with-minimal-new-evidence</link>
