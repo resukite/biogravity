@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T18:04:53.478Z",
-  "totalUrls": 289,
+  "updatedAt": "2026-12-15T22:18:22.623Z",
+  "totalUrls": 291,
   "indexedCount": 112,
-  "notIndexedCount": 177,
-  "indexedPercentage": "38.8%",
-  "pushedToIndexingCount": 177,
+  "notIndexedCount": 179,
+  "indexedPercentage": "38.5%",
+  "pushedToIndexingCount": 179,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,18 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/hilbert-space-staggering-for-model-non-hermitian-operators-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-15T22:18:21.862Z"
+    },
+    {
+      "url": "https://biogravity.space/news/two-parameter-mean-velocity-profile-in-stably-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-15T22:18:21.862Z"
     },
     {
       "url": "https://biogravity.space/news/optimal-bounds-on-permutation-invariant-quantum-new-evidence-in",
