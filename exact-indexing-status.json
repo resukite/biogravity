@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-15T22:18:22.623Z",
-  "totalUrls": 291,
+  "updatedAt": "2026-12-16T13:47:41.561Z",
+  "totalUrls": 293,
   "indexedCount": 112,
-  "notIndexedCount": 179,
-  "indexedPercentage": "38.5%",
-  "pushedToIndexingCount": 179,
+  "notIndexedCount": 181,
+  "indexedPercentage": "38.2%",
+  "pushedToIndexingCount": 181,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,18 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/shine-bright-like-a-sub-neptune-explaining-gj-1214-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-16T13:47:41.149Z"
+    },
+    {
+      "url": "https://biogravity.space/news/slip-velocity-of-finite-size-fibers-in-turbulence-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-16T13:47:41.149Z"
     },
     {
       "url": "https://biogravity.space/news/hilbert-space-staggering-for-model-non-hermitian-operators-new",

@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Tue, 15 Dec 2026 22:18:22 GMT  
-> **Total Canonical Pages**: 291  
-> **Google Indexation Progress**: **38.5%** (112 indexed / 179 in queue)  
+> **Automated Cloud Run**: Wed, 16 Dec 2026 13:47:41 GMT  
+> **Total Canonical Pages**: 293  
+> **Google Indexation Progress**: **38.2%** (112 indexed / 181 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 179 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 181 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,8 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/shine-bright-like-a-sub-neptune-explaining-gj-1214-new-evidence`](https://biogravity.space/news/shine-bright-like-a-sub-neptune-explaining-gj-1214-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-16 |
+| [`/news/slip-velocity-of-finite-size-fibers-in-turbulence-new-evidence`](https://biogravity.space/news/slip-velocity-of-finite-size-fibers-in-turbulence-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-16 |
 | [`/news/hilbert-space-staggering-for-model-non-hermitian-operators-new`](https://biogravity.space/news/hilbert-space-staggering-for-model-non-hermitian-operators-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-15 |
 | [`/news/two-parameter-mean-velocity-profile-in-stably-new-evidence-in`](https://biogravity.space/news/two-parameter-mean-velocity-profile-in-stably-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-15 |
 | [`/news/optimal-bounds-on-permutation-invariant-quantum-new-evidence-in`](https://biogravity.space/news/optimal-bounds-on-permutation-invariant-quantum-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-14 |
