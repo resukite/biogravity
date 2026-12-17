@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:30:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:33:09 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Close-in planets are more common around stars with: New Evidence in Space &amp; Astronomy</title>
+      <link>https://biogravity.space/news/close-in-planets-are-more-common-around-stars-with-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/close-in-planets-are-more-common-around-stars-with-new-evidence</guid>
+      <pubDate>Thu, 17 Dec 2026 21:33:05 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Close-in planets are more common around stars with: New Evidence in Space &amp; Astronomy: Whether close-in planets are more common in systems with outer giant planets provides a test of how planetary systems form. We combine a uniform sample of close-in planet candidates (0.5-16 d, 2-20 $\mathrm{R}_\oplus$) detected in TESS with outer giant planets from the Gaia DR4 exoplanet candidate catalogue. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.27197v1).</description>
+      <category>Space &amp; Astronomy</category>
+    </item>
+    <item>
+      <title>Data-Free Training of Neural Network Subgrid-Scale: New Evidence in Biophysics &amp; Genomics</title>
+      <link>https://biogravity.space/news/data-free-training-of-neural-network-subgrid-scale-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/data-free-training-of-neural-network-subgrid-scale-new-evidence</guid>
+      <pubDate>Thu, 17 Dec 2026 21:33:05 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Data-Free Training of Neural Network Subgrid-Scale: New Evidence in Biophysics &amp; Genomics: This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.27198v1).</description>
+      <category>Biophysics &amp; Genomics</category>
+    </item>
     <item>
       <title>Per-event quantum state tomography at particle colliders: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/per-event-quantum-state-tomography-at-particle-colliders-new</link>
