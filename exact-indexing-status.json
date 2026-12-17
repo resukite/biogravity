@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T13:47:41.561Z",
-  "totalUrls": 293,
+  "updatedAt": "2026-12-17T08:59:00.838Z",
+  "totalUrls": 299,
   "indexedCount": 112,
-  "notIndexedCount": 181,
-  "indexedPercentage": "38.2%",
-  "pushedToIndexingCount": 181,
+  "notIndexedCount": 187,
+  "indexedPercentage": "37.5%",
+  "pushedToIndexingCount": 187,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/distillability-implies-many-copy-bell-nonlocality-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-17T08:58:59.330Z"
+    },
+    {
+      "url": "https://biogravity.space/news/low-reynolds-number-drag-on-a-sphere-to-cubic-order-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-17T08:58:59.330Z"
+    },
+    {
+      "url": "https://biogravity.space/news/end-to-end-framework-for-architecture-trades-for-the-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-17T08:58:59.330Z"
+    },
+    {
+      "url": "https://biogravity.space/news/bulk-strong-zero-modes-at-infinite-randomness-criticality-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-17T08:58:59.330Z"
+    },
+    {
+      "url": "https://biogravity.space/news/classical-verification-of-quantum-computation-without-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-17T08:58:59.330Z"
+    },
+    {
+      "url": "https://biogravity.space/news/two-new-transiting-exocomet-systems-from-tess-a-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-17T08:58:59.330Z"
     },
     {
       "url": "https://biogravity.space/news/shine-bright-like-a-sub-neptune-explaining-gj-1214-new-evidence",
