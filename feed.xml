@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:57:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:30:19 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Per-event quantum state tomography at particle colliders: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/per-event-quantum-state-tomography-at-particle-colliders-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/per-event-quantum-state-tomography-at-particle-colliders-new</guid>
+      <pubDate>Thu, 17 Dec 2026 17:30:13 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Per-event quantum state tomography at particle colliders: New Evidence in Quantum &amp; Physics: We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.27204v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Experimental advantages from tunable space-time: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/experimental-advantages-from-tunable-space-time-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/experimental-advantages-from-tunable-space-time-new-evidence-in</guid>
+      <pubDate>Thu, 17 Dec 2026 17:30:13 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Experimental advantages from tunable space-time: New Evidence in Quantum &amp; Physics: Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive circuits can outweigh their benefits at experimentally relevant scales. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.27216v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Stellar and Planetary Oscillations including Rotation: New Evidence in Space &amp; Astronomy</title>
       <link>https://biogravity.space/news/stellar-and-planetary-oscillations-including-rotation-new</link>
