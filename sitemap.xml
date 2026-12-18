@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/imaging-spin-glass-formation-one-flip-at-a-time-new-evidence-in</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=6612527714</image:loc>
+      <image:title>Imaging spin-glass formation one flip at a time: New Evidence in Clean Energy &amp; Materials</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/neither-hermitian-nor-markovian-memory-and-new-evidence-in</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=19368559545</image:loc>
+      <image:title>Neither Hermitian nor Markovian: memory and: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/roasting-marshmallows-program-with-igrins-on-gemini-new-evidence</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
