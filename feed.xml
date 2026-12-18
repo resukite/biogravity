@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:27:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:20:26 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mixed electric-magnetic basis for Hamiltonian SU(3): New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/mixed-electric-magnetic-basis-for-hamiltonian-su-3-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/mixed-electric-magnetic-basis-for-hamiltonian-su-3-new-evidence</guid>
+      <pubDate>Fri, 18 Dec 2026 21:20:20 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Mixed electric-magnetic basis for Hamiltonian SU(3): New Evidence in Quantum &amp; Physics: Hamiltonian lattice simulations of non-Abelian gauge theories near the continuum limit require resolving low-energy wave functions which have appreciable support over a large number of electric eigenstates. Consequently, conventional electric basis truncations become increasingly inefficient at weak coupling. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29425v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Quantum phase-space lithography: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/quantum-phase-space-lithography-new-evidence-in-quantum-physics</link>
+      <guid isPermaLink="true">https://biogravity.space/news/quantum-phase-space-lithography-new-evidence-in-quantum-physics</guid>
+      <pubDate>Fri, 18 Dec 2026 21:20:20 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Quantum phase-space lithography: New Evidence in Quantum &amp; Physics: For an electron in a strong perpendicular magnetic field, the guiding-center coordinates form a canonical pair, $[\hat X,\hat Y]=+i\lB^2$: the drift plane is a phase space whose both coordinates are laboratory coordinates, and the frozen-index guiding-center mode has no frequency of its own, so a laboratory-static electrode pattern is its complete Hamiltonian. We develop this fact into a quantitative design method, quantum phase-space lithography: a constructive transfer function mapping gate voltages to projected guiding-center Hamiltonians through the electrostatic standoff kernel and the Landau form factor. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29426v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Imaging spin-glass formation one flip at a time: New Evidence in Clean Energy &amp; Materials</title>
       <link>https://biogravity.space/news/imaging-spin-glass-formation-one-flip-at-a-time-new-evidence-in</link>
