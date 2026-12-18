@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Thu, 17 Dec 2026 08:59:00 GMT  
-> **Total Canonical Pages**: 299  
-> **Google Indexation Progress**: **37.5%** (112 indexed / 187 in queue)  
+> **Automated Cloud Run**: Fri, 18 Dec 2026 08:56:49 GMT  
+> **Total Canonical Pages**: 309  
+> **Google Indexation Progress**: **36.2%** (112 indexed / 197 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 187 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 197 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,16 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/roasting-marshmallows-program-with-igrins-on-gemini-new-evidence`](https://biogravity.space/news/roasting-marshmallows-program-with-igrins-on-gemini-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/algebraic-structures-from-lattice-surgery-on-new-evidence-in`](https://biogravity.space/news/algebraic-structures-from-lattice-surgery-on-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/soupe-a-stevens-operator-utility-package-for-everyone-new`](https://biogravity.space/news/soupe-a-stevens-operator-utility-package-for-everyone-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/limb-darkening-of-18-tess-solar-like-oscillators-with-new`](https://biogravity.space/news/limb-darkening-of-18-tess-solar-like-oscillators-with-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/close-in-planets-are-more-common-around-stars-with-new-evidence`](https://biogravity.space/news/close-in-planets-are-more-common-around-stars-with-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/data-free-training-of-neural-network-subgrid-scale-new-evidence`](https://biogravity.space/news/data-free-training-of-neural-network-subgrid-scale-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/per-event-quantum-state-tomography-at-particle-colliders-new`](https://biogravity.space/news/per-event-quantum-state-tomography-at-particle-colliders-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/experimental-advantages-from-tunable-space-time-new-evidence-in`](https://biogravity.space/news/experimental-advantages-from-tunable-space-time-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/stellar-and-planetary-oscillations-including-rotation-new`](https://biogravity.space/news/stellar-and-planetary-oscillations-including-rotation-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
+| [`/news/quantum-simulation-of-monopole-dynamics-in-new-evidence-in`](https://biogravity.space/news/quantum-simulation-of-monopole-dynamics-in-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-18 |
 | [`/news/distillability-implies-many-copy-bell-nonlocality-new-evidence`](https://biogravity.space/news/distillability-implies-many-copy-bell-nonlocality-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-17 |
 | [`/news/low-reynolds-number-drag-on-a-sphere-to-cubic-order-new-evidence`](https://biogravity.space/news/low-reynolds-number-drag-on-a-sphere-to-cubic-order-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-17 |
 | [`/news/end-to-end-framework-for-architecture-trades-for-the-new`](https://biogravity.space/news/end-to-end-framework-for-architecture-trades-for-the-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-17 |

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T08:59:00.838Z",
-  "totalUrls": 299,
+  "updatedAt": "2026-12-18T08:56:49.465Z",
+  "totalUrls": 309,
   "indexedCount": 112,
-  "notIndexedCount": 187,
-  "indexedPercentage": "37.5%",
-  "pushedToIndexingCount": 187,
+  "notIndexedCount": 197,
+  "indexedPercentage": "36.2%",
+  "pushedToIndexingCount": 197,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,66 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/roasting-marshmallows-program-with-igrins-on-gemini-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/algebraic-structures-from-lattice-surgery-on-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/soupe-a-stevens-operator-utility-package-for-everyone-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/limb-darkening-of-18-tess-solar-like-oscillators-with-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/close-in-planets-are-more-common-around-stars-with-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/data-free-training-of-neural-network-subgrid-scale-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/per-event-quantum-state-tomography-at-particle-colliders-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/experimental-advantages-from-tunable-space-time-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/stellar-and-planetary-oscillations-including-rotation-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
+    },
+    {
+      "url": "https://biogravity.space/news/quantum-simulation-of-monopole-dynamics-in-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-18T08:56:48.203Z"
     },
     {
       "url": "https://biogravity.space/news/distillability-implies-many-copy-bell-nonlocality-new-evidence",
