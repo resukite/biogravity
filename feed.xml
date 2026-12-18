@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:33:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:50:10 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SOuPE: a Stevens Operator Utility Package for Everyone: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/soupe-a-stevens-operator-utility-package-for-everyone-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/soupe-a-stevens-operator-utility-package-for-everyone-new</guid>
+      <pubDate>Fri, 18 Dec 2026 02:50:05 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>SOuPE: a Stevens Operator Utility Package for Everyone: New Evidence in Quantum &amp; Physics: Stevens equivalent operators provide a convenient basis for expressing crystal-field Hamiltonians within a fixed total-angular-momentum manifold $J$, using real tesseral components and real-valued crystal-field parameters. SOuPE (Stevens Operator Utility Package for Everyone) is a lightweight Python package that supports the construction of rare-earth crystal-field Hamiltonians using the open-source quantum simulation library QuTiP. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.27800v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Limb Darkening of 18 TESS Solar-like Oscillators with: New Evidence in Space &amp; Astronomy</title>
+      <link>https://biogravity.space/news/limb-darkening-of-18-tess-solar-like-oscillators-with-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/limb-darkening-of-18-tess-solar-like-oscillators-with-new</guid>
+      <pubDate>Fri, 18 Dec 2026 02:50:05 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Limb Darkening of 18 TESS Solar-like Oscillators with: New Evidence in Space &amp; Astronomy: Limb darkening (LD) describes the centre-to-limb variation of the intensity across a stellar disc. It is important when measuring stellar angular diameters and for exoplanet transits and is generally inferred from atmospheric models. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.27803v1).</description>
+      <category>Space &amp; Astronomy</category>
+    </item>
     <item>
       <title>Close-in planets are more common around stars with: New Evidence in Space &amp; Astronomy</title>
       <link>https://biogravity.space/news/close-in-planets-are-more-common-around-stars-with-new-evidence</link>
