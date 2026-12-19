@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:56:27 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Efficient Quantum Spherical Harmonic Transform: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/efficient-quantum-spherical-harmonic-transform-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/efficient-quantum-spherical-harmonic-transform-new-evidence-in</guid>
+      <pubDate>Sat, 19 Dec 2026 18:56:22 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Efficient Quantum Spherical Harmonic Transform: New Evidence in Quantum &amp; Physics: We construct efficient quantum circuits for a fundamental transform in theoretical physics defined by the spherical harmonics. This transform switches between angular momentum labels and the spherical harmonic wavefunctions within a bandlimit $B$ up to an error $\varepsilon$ in time poly$(\log B, \log 1/\varepsilon)$. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29388v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>High-fidelity in-place preparation of logical states: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/high-fidelity-in-place-preparation-of-logical-states-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/high-fidelity-in-place-preparation-of-logical-states-new</guid>
+      <pubDate>Sat, 19 Dec 2026 18:56:22 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>High-fidelity in-place preparation of logical states: New Evidence in Quantum &amp; Physics: Gate teleportation offers a route to addressable universal computation in high-rate quantum low-density parity-check codes, but it requires suitable logical resource states within a single resource block. Preparing and transferring these inhomogeneous states can incur substantial overhead, creating a bottleneck for logical computation even when the code provides an efficient quantum memory. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29389v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Training Thermodynamic Language Models for Code by: New Evidence in Biophysics &amp; Genomics</title>
       <link>https://biogravity.space/news/training-thermodynamic-language-models-for-code-by-new-evidence</link>
