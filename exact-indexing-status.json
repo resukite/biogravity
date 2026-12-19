@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T08:56:49.465Z",
-  "totalUrls": 309,
+  "updatedAt": "2026-12-19T08:44:07.813Z",
+  "totalUrls": 317,
   "indexedCount": 112,
-  "notIndexedCount": 197,
-  "indexedPercentage": "36.2%",
-  "pushedToIndexingCount": 197,
+  "notIndexedCount": 205,
+  "indexedPercentage": "35.3%",
+  "pushedToIndexingCount": 205,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,54 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/price-of-reversing-unknown-quantum-noise-new-evidence-in-quantum",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/information-optimal-correlated-decoding-of-quantum-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/continuous-non-invertible-symmetries-in-the-potts-model-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/squeezing-and-upconversion-with-adiabatic-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/mixed-electric-magnetic-basis-for-hamiltonian-su-3-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/quantum-phase-space-lithography-new-evidence-in-quantum-physics",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/imaging-spin-glass-formation-one-flip-at-a-time-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
+    },
+    {
+      "url": "https://biogravity.space/news/neither-hermitian-nor-markovian-memory-and-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-19T08:44:06.506Z"
     },
     {
       "url": "https://biogravity.space/news/roasting-marshmallows-program-with-igrins-on-gemini-new-evidence",
