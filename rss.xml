@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:47:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:43:27 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Price of reversing unknown quantum noise: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/price-of-reversing-unknown-quantum-noise-new-evidence-in-quantum</link>
+      <guid isPermaLink="true">https://biogravity.space/news/price-of-reversing-unknown-quantum-noise-new-evidence-in-quantum</guid>
+      <pubDate>Sat, 19 Dec 2026 08:43:24 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Price of reversing unknown quantum noise: New Evidence in Quantum &amp; Physics: An unknown unitary can be inverted exactly with finitely many black-box queries. For noisy channels the canonical reversal is the Petz recovery map, the quantum analogue of Bayes&apos; rule, and one may expect that it, too, can be implemented exactly from finitely many queries to the unknown channel. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29409v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Information-Optimal Correlated Decoding of Quantum: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/information-optimal-correlated-decoding-of-quantum-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/information-optimal-correlated-decoding-of-quantum-new-evidence</guid>
+      <pubDate>Sat, 19 Dec 2026 08:43:23 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Information-Optimal Correlated Decoding of Quantum: New Evidence in Quantum &amp; Physics: We introduce a variational framework for correlated decoding in quantum error correction and derive from it two general and efficient reweighting algorithms. Many practical decoders map the detector error model (DEM) of a noisy circuit onto a simpler DEM that is more efficient to decode, for example by decomposing hyperedges into the edges of a matching graph or by splitting the decoding problem of a CSS code into separate $X$ and $Z$ components. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29412v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Continuous non-invertible symmetries in the Potts model: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/continuous-non-invertible-symmetries-in-the-potts-model-new</link>
