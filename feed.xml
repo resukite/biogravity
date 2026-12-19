@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:43:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:45:43 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Training Thermodynamic Language Models for Code by: New Evidence in Biophysics &amp; Genomics</title>
+      <link>https://biogravity.space/news/training-thermodynamic-language-models-for-code-by-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/training-thermodynamic-language-models-for-code-by-new-evidence</guid>
+      <pubDate>Sat, 19 Dec 2026 14:45:38 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Training Thermodynamic Language Models for Code by: New Evidence in Biophysics &amp; Genomics: Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29391v1).</description>
+      <category>Biophysics &amp; Genomics</category>
+    </item>
+    <item>
+      <title>Broad Hierarchy of Relaxation Times at the Edge of: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/broad-hierarchy-of-relaxation-times-at-the-edge-of-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/broad-hierarchy-of-relaxation-times-at-the-edge-of-new-evidence</guid>
+      <pubDate>Sat, 19 Dec 2026 14:45:38 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Broad Hierarchy of Relaxation Times at the Edge of: New Evidence in Quantum &amp; Physics: Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of the random mixed-field Ising chain - Imbrie model - up to $L=30$ spins ($\approx10^9$ states) and resolve the local dynamics at the level of each individual spin. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29407v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Price of reversing unknown quantum noise: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/price-of-reversing-unknown-quantum-noise-new-evidence-in-quantum</link>

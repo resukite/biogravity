@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/training-thermodynamic-language-models-for-code-by-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:45:38.476Z</news:publication_date>
+      <news:title>Training Thermodynamic Language Models for Code by: New Evidence in Biophysics &amp; Genomics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/broad-hierarchy-of-relaxation-times-at-the-edge-of-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:45:38.445Z</news:publication_date>
+      <news:title>Broad Hierarchy of Relaxation Times at the Edge of: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/price-of-reversing-unknown-quantum-noise-new-evidence-in-quantum</loc>
     <news:news>
       <news:publication>
