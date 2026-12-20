@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T08:44:07.813Z",
-  "totalUrls": 317,
+  "updatedAt": "2026-12-20T08:48:41.875Z",
+  "totalUrls": 327,
   "indexedCount": 112,
-  "notIndexedCount": 205,
-  "indexedPercentage": "35.3%",
-  "pushedToIndexingCount": 205,
+  "notIndexedCount": 215,
+  "indexedPercentage": "34.3%",
+  "pushedToIndexingCount": 215,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,66 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/certified-mirror-randomized-benchmarking-without-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/automorphism-finding-and-logical-clifford-analysis-for-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/toward-scalable-quantum-classical-auxiliary-field-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/false-vacuum-decay-near-a-tricritical-point-on-quantum-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/thermodynamic-value-of-prediction-with-quantum-memory-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/3-1d-su-3-yang-mills-with-the-theta-term-using-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/efficient-quantum-spherical-harmonic-transform-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/high-fidelity-in-place-preparation-of-logical-states-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/training-thermodynamic-language-models-for-code-by-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
+    },
+    {
+      "url": "https://biogravity.space/news/broad-hierarchy-of-relaxation-times-at-the-edge-of-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-20T08:48:40.482Z"
     },
     {
       "url": "https://biogravity.space/news/price-of-reversing-unknown-quantum-noise-new-evidence-in-quantum",
