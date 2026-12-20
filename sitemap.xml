@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/acoustic-focusing-of-millimetre-scale-particles-at-new-evidence</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=3635270035</image:loc>
+      <image:title>Acoustic focusing of millimetre-scale particles at: New Evidence in Clean Energy &amp; Materials</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/wigner-s-friend-doesn-t-know-quantum-mechanics-new-evidence-in</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=198296475</image:loc>
+      <image:title>Wigner&apos;s friend doesn&apos;t know quantum mechanics: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/certified-mirror-randomized-benchmarking-without-new-evidence-in</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
