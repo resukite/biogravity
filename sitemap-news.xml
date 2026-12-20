@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/toward-scalable-quantum-classical-auxiliary-field-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:28:42.727Z</news:publication_date>
+      <news:title>Toward scalable quantum-classical auxiliary-field: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/false-vacuum-decay-near-a-tricritical-point-on-quantum-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:28:42.698Z</news:publication_date>
+      <news:title>False vacuum decay near a tricritical point on quantum: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/thermodynamic-value-of-prediction-with-quantum-memory-new</loc>
     <news:news>
       <news:publication>

@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:36:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:28:47 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Toward scalable quantum-classical auxiliary-field: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/toward-scalable-quantum-classical-auxiliary-field-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/toward-scalable-quantum-classical-auxiliary-field-new-evidence</guid>
+      <pubDate>Sun, 20 Dec 2026 02:28:42 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Toward scalable quantum-classical auxiliary-field: New Evidence in Quantum &amp; Physics: The quantum-classical auxiliary-field quantum Monte Carlo method (QC-AFQMC) combines the advantages of quantum-computer-generated trial states with the capacity of classical phaseless AFQMC for treating strongly correlated electronic problems. With high-quality trial states prepared on a quantum computer within a selected active space, classical postprocessing efficiently approaches the full-space ground state through stochastic imaginary-time evolution. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29365v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>False vacuum decay near a tricritical point on quantum: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/false-vacuum-decay-near-a-tricritical-point-on-quantum-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/false-vacuum-decay-near-a-tricritical-point-on-quantum-new</guid>
+      <pubDate>Sun, 20 Dec 2026 02:28:42 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>False vacuum decay near a tricritical point on quantum: New Evidence in Quantum &amp; Physics: False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29370v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Thermodynamic Value of Prediction with Quantum Memory: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/thermodynamic-value-of-prediction-with-quantum-memory-new</link>
