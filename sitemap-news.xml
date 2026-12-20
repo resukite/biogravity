@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/exact-rank-one-inversion-for-nonequilibrium-steady-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:56:31.810Z</news:publication_date>
+      <news:title>Exact Rank-One Inversion for Nonequilibrium Steady: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/classification-of-quantum-codes-from-symmetry-and-duality-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:56:31.782Z</news:publication_date>
+      <news:title>Classification of quantum codes from symmetry and duality: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/acoustic-focusing-of-millimetre-scale-particles-at-new-evidence</loc>
     <news:news>
       <news:publication>
