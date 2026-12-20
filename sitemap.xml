@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/certified-mirror-randomized-benchmarking-without-new-evidence-in</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=11814484237</image:loc>
+      <image:title>Certified mirror randomized benchmarking without: New Evidence in Earth &amp; Geology</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/automorphism-finding-and-logical-clifford-analysis-for-new</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=17063618026</image:loc>
+      <image:title>Automorphism Finding and Logical Clifford Analysis for: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/toward-scalable-quantum-classical-auxiliary-field-new-evidence</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>

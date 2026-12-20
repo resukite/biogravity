@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:28:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:47:16 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Certified mirror randomized benchmarking without: New Evidence in Earth &amp; Geology</title>
+      <link>https://biogravity.space/news/certified-mirror-randomized-benchmarking-without-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/certified-mirror-randomized-benchmarking-without-new-evidence-in</guid>
+      <pubDate>Sun, 20 Dec 2026 08:47:11 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Certified mirror randomized benchmarking without: New Evidence in Earth &amp; Geology: Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers report, such as layer error rates, layer fidelities, and errors per layered gate. Computing their uncertainty requires assuming the process polarization decays exponentially with the circuit depth. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29350v1).</description>
+      <category>Earth &amp; Geology</category>
+    </item>
+    <item>
+      <title>Automorphism Finding and Logical Clifford Analysis for: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/automorphism-finding-and-logical-clifford-analysis-for-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/automorphism-finding-and-logical-clifford-analysis-for-new</guid>
+      <pubDate>Sun, 20 Dec 2026 08:47:11 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Automorphism Finding and Logical Clifford Analysis for: New Evidence in Quantum &amp; Physics: Code automorphisms have important applications in cryptography, decoding and logical operations for quantum error-correcting codes. Finding code automorphisms can be done using Leon&apos;s algorithm or by mapping to a graph automorphism problem. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.29357v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Toward scalable quantum-classical auxiliary-field: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/toward-scalable-quantum-classical-auxiliary-field-new-evidence</link>
