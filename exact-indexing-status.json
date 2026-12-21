@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T08:48:41.875Z",
-  "totalUrls": 327,
+  "updatedAt": "2026-12-21T09:50:12.157Z",
+  "totalUrls": 332,
   "indexedCount": 112,
-  "notIndexedCount": 215,
-  "indexedPercentage": "34.3%",
-  "pushedToIndexingCount": 215,
+  "notIndexedCount": 220,
+  "indexedPercentage": "33.7%",
+  "pushedToIndexingCount": 220,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,36 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/complete-classification-of-distance-hereditary-graphs-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-21T09:50:11.380Z"
+    },
+    {
+      "url": "https://biogravity.space/news/exact-rank-one-inversion-for-nonequilibrium-steady-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-21T09:50:11.380Z"
+    },
+    {
+      "url": "https://biogravity.space/news/classification-of-quantum-codes-from-symmetry-and-duality-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-21T09:50:11.380Z"
+    },
+    {
+      "url": "https://biogravity.space/news/acoustic-focusing-of-millimetre-scale-particles-at-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-21T09:50:11.380Z"
+    },
+    {
+      "url": "https://biogravity.space/news/wigner-s-friend-doesn-t-know-quantum-mechanics-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-21T09:50:11.380Z"
     },
     {
       "url": "https://biogravity.space/news/certified-mirror-randomized-benchmarking-without-new-evidence-in",
