@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/volume-oscillations-sustain-more-replicating-templates-new</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=5553215255</image:loc>
+      <image:title>Volume oscillations sustain more replicating templates: New Evidence in Earth &amp; Geology</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/characterization-and-compilation-of-optical-loop-based-new</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=2253465962</image:loc>
+      <image:title>Characterization and Compilation of Optical Loop-Based: New Evidence in Earth &amp; Geology</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/chirality-induced-microwave-nonreciprocity-in-a-new-evidence-in</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
