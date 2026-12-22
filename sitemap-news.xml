@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/predicting-the-power-law-tail-of-tunneling-decay-from-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T20:36:18.489Z</news:publication_date>
+      <news:title>Predicting the Power-Law Tail of Tunneling Decay from: New Evidence in Clean Energy &amp; Materials</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/birth-radius-trends-of-giant-planets-reflect-the-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T20:36:18.473Z</news:publication_date>
+      <news:title>Birth radius trends of giant planets reflect the: New Evidence in Space &amp; Astronomy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/volume-oscillations-sustain-more-replicating-templates-new</loc>
     <news:news>
       <news:publication>
