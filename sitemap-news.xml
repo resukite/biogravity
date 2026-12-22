@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/chirality-induced-microwave-nonreciprocity-in-a-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:27:39.059Z</news:publication_date>
+      <news:title>Chirality-induced microwave nonreciprocity in a: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/existence-and-degenerate-perturbation-bifurcation-of-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:27:39.039Z</news:publication_date>
+      <news:title>Existence and degenerate-perturbation bifurcation of: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/flexible-quantum-error-correction-in-silicon-new-evidence-in</loc>
     <news:news>
       <news:publication>
