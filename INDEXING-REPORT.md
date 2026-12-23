@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Tue, 22 Dec 2026 09:39:08 GMT  
-> **Total Canonical Pages**: 338  
-> **Google Indexation Progress**: **33.1%** (112 indexed / 226 in queue)  
+> **Automated Cloud Run**: Wed, 23 Dec 2026 09:16:34 GMT  
+> **Total Canonical Pages**: 346  
+> **Google Indexation Progress**: **32.4%** (112 indexed / 234 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 226 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 234 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,14 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/testing-the-classicality-of-spin-at-particle-colliders-new`](https://biogravity.space/news/testing-the-classicality-of-spin-at-particle-colliders-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/two-space-telescopes-three-detection-methods-and-a-new-evidence`](https://biogravity.space/news/two-space-telescopes-three-detection-methods-and-a-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/super-to-subradiance-catch-and-release-in-a-new-evidence-in`](https://biogravity.space/news/super-to-subradiance-catch-and-release-in-a-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/coherent-out-of-light-cone-excitations-in-a-new-evidence-in`](https://biogravity.space/news/coherent-out-of-light-cone-excitations-in-a-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/predicting-the-power-law-tail-of-tunneling-decay-from-new`](https://biogravity.space/news/predicting-the-power-law-tail-of-tunneling-decay-from-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/birth-radius-trends-of-giant-planets-reflect-the-new-evidence-in`](https://biogravity.space/news/birth-radius-trends-of-giant-planets-reflect-the-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/volume-oscillations-sustain-more-replicating-templates-new`](https://biogravity.space/news/volume-oscillations-sustain-more-replicating-templates-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
+| [`/news/characterization-and-compilation-of-optical-loop-based-new`](https://biogravity.space/news/characterization-and-compilation-of-optical-loop-based-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-23 |
 | [`/news/chirality-induced-microwave-nonreciprocity-in-a-new-evidence-in`](https://biogravity.space/news/chirality-induced-microwave-nonreciprocity-in-a-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-22 |
 | [`/news/existence-and-degenerate-perturbation-bifurcation-of-new`](https://biogravity.space/news/existence-and-degenerate-perturbation-bifurcation-of-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-22 |
 | [`/news/flexible-quantum-error-correction-in-silicon-new-evidence-in`](https://biogravity.space/news/flexible-quantum-error-correction-in-silicon-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-22 |

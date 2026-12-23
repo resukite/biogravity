@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T09:39:08.275Z",
-  "totalUrls": 338,
+  "updatedAt": "2026-12-23T09:16:34.746Z",
+  "totalUrls": 346,
   "indexedCount": 112,
-  "notIndexedCount": 226,
-  "indexedPercentage": "33.1%",
-  "pushedToIndexingCount": 226,
+  "notIndexedCount": 234,
+  "indexedPercentage": "32.4%",
+  "pushedToIndexingCount": 234,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,54 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/testing-the-classicality-of-spin-at-particle-colliders-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/two-space-telescopes-three-detection-methods-and-a-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/super-to-subradiance-catch-and-release-in-a-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/coherent-out-of-light-cone-excitations-in-a-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/predicting-the-power-law-tail-of-tunneling-decay-from-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/birth-radius-trends-of-giant-planets-reflect-the-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/volume-oscillations-sustain-more-replicating-templates-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/characterization-and-compilation-of-optical-loop-based-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-23T09:16:33.566Z"
     },
     {
       "url": "https://biogravity.space/news/chirality-induced-microwave-nonreciprocity-in-a-new-evidence-in",
