@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/testing-the-classicality-of-spin-at-particle-colliders-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:15:16.446Z</news:publication_date>
+      <news:title>Testing the classicality of spin at particle colliders: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/two-space-telescopes-three-detection-methods-and-a-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:15:16.430Z</news:publication_date>
+      <news:title>Two Space Telescopes, Three Detection Methods, and a: New Evidence in Space &amp; Astronomy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/super-to-subradiance-catch-and-release-in-a-new-evidence-in</loc>
     <news:news>
       <news:publication>
