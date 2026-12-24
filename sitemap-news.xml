@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/clogging-free-particle-separation-in-a-deterministic-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:57:43.749Z</news:publication_date>
+      <news:title>Clogging-free particle separation in a deterministic: New Evidence in Biophysics &amp; Genomics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/classical-simulation-of-quantum-annealing-via-coherent-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:57:43.725Z</news:publication_date>
+      <news:title>Classical Simulation of Quantum Annealing via Coherent: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/explicit-logarithmic-depth-block-encodings-of-the-new-evidence</loc>
     <news:news>
       <news:publication>

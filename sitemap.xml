@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/clogging-free-particle-separation-in-a-deterministic-new</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=14519948033</image:loc>
+      <image:title>Clogging-free particle separation in a deterministic: New Evidence in Biophysics &amp; Genomics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/classical-simulation-of-quantum-annealing-via-coherent-new</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=24339057312</image:loc>
+      <image:title>Classical Simulation of Quantum Annealing via Coherent: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/explicit-logarithmic-depth-block-encodings-of-the-new-evidence</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
