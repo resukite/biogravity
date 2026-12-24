@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T09:16:34.746Z",
-  "totalUrls": 346,
+  "updatedAt": "2026-12-24T09:34:09.095Z",
+  "totalUrls": 352,
   "indexedCount": 112,
-  "notIndexedCount": 234,
-  "indexedPercentage": "32.4%",
-  "pushedToIndexingCount": 234,
+  "notIndexedCount": 240,
+  "indexedPercentage": "31.8%",
+  "pushedToIndexingCount": 240,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/explicit-logarithmic-depth-block-encodings-of-the-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-24T09:34:07.762Z"
+    },
+    {
+      "url": "https://biogravity.space/news/morita-equivalence-and-quantum-complementarity-in-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-24T09:34:07.762Z"
+    },
+    {
+      "url": "https://biogravity.space/news/programming-spatial-entanglement-a-compressed-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-24T09:34:07.762Z"
+    },
+    {
+      "url": "https://biogravity.space/news/textit-roman-space-telescope-characterization-of-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-24T09:34:07.762Z"
+    },
+    {
+      "url": "https://biogravity.space/news/fast-quantum-algorithms-for-collision-finding-require-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-24T09:34:07.762Z"
+    },
+    {
+      "url": "https://biogravity.space/news/symmetry-enhanced-detection-of-entanglement-in-quantum-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-24T09:34:07.762Z"
     },
     {
       "url": "https://biogravity.space/news/testing-the-classicality-of-spin-at-particle-colliders-new",
