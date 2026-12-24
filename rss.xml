@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:24:39 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Where does the charge go? Encrypted quantum cloning: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence</guid>
+      <pubDate>Thu, 24 Dec 2026 22:24:33 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Where does the charge go? Encrypted quantum cloning: New Evidence in Quantum &amp; Physics: Encrypted quantum cloning distributes an unknown qubit among several encrypted signals, each recoverable with a shared key. We ask what quantum confidentiality costs when the encoder must respect a conservation law and so be covariant under a $U(1)$ symmetry with a transversal charge, and answer it by following where the logical charge goes. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.39675v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Turbulent magnetic decay at low Reynolds numbers: New Evidence in Biophysics &amp; Genomics</title>
+      <link>https://biogravity.space/news/turbulent-magnetic-decay-at-low-reynolds-numbers-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/turbulent-magnetic-decay-at-low-reynolds-numbers-new-evidence-in</guid>
+      <pubDate>Thu, 24 Dec 2026 22:24:33 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Turbulent magnetic decay at low Reynolds numbers: New Evidence in Biophysics &amp; Genomics: Primordial magnetic fields (PMFs) evolve through alternating periods of turbulent and viscous magnetohydrodynamics (MHD). Near the time of recombination, the plasma is in a highly viscous state due to the large drag imposed by free-streaming photons. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.39678v1).</description>
+      <category>Biophysics &amp; Genomics</category>
+    </item>
     <item>
       <title>Clogging-free particle separation in a deterministic: New Evidence in Biophysics &amp; Genomics</title>
       <link>https://biogravity.space/news/clogging-free-particle-separation-in-a-deterministic-new</link>

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T22:24:33.779Z</news:publication_date>
+      <news:title>Where does the charge go? Encrypted quantum cloning: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/turbulent-magnetic-decay-at-low-reynolds-numbers-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T22:24:33.754Z</news:publication_date>
+      <news:title>Turbulent magnetic decay at low Reynolds numbers: New Evidence in Biophysics &amp; Genomics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/clogging-free-particle-separation-in-a-deterministic-new</loc>
     <news:news>
       <news:publication>

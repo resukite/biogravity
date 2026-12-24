@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=3482971448</image:loc>
+      <image:title>Where does the charge go? Encrypted quantum cloning: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/turbulent-magnetic-decay-at-low-reynolds-numbers-new-evidence-in</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=17346728813</image:loc>
+      <image:title>Turbulent magnetic decay at low Reynolds numbers: New Evidence in Biophysics &amp; Genomics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/clogging-free-particle-separation-in-a-deterministic-new</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
