@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:24:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:30:12 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Coherence-Induced Entanglement in Ideal Dicke: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/coherence-induced-entanglement-in-ideal-dicke-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/coherence-induced-entanglement-in-ideal-dicke-new-evidence-in</guid>
+      <pubDate>Fri, 25 Dec 2026 03:30:07 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Coherence-Induced Entanglement in Ideal Dicke: New Evidence in Quantum &amp; Physics: Ideal collective (Dicke) decay preserves separability for separable initial states that are diagonal in the symmetric Dicke basis, including full inversion. We show that the same dynamics generates pairwise entanglement from every coherent product preparation \(|ψ_p\rangle^{\otimes N}\), obtained from full inversion by a single global pulse, for every finite \(N\ge2\) and every excitation probability \(0&amp;lt;p&amp;lt;1\). Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.40739v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Real-Time Dynamic Decoding for Fast Transversal: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/real-time-dynamic-decoding-for-fast-transversal-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/real-time-dynamic-decoding-for-fast-transversal-new-evidence-in</guid>
+      <pubDate>Fri, 25 Dec 2026 03:30:07 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Real-Time Dynamic Decoding for Fast Transversal: New Evidence in Quantum &amp; Physics: Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.40740v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Where does the charge go? Encrypted quantum cloning: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence</link>
