@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:42:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:17:37 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Classical Obfuscation of Quantum Channels: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/classical-obfuscation-of-quantum-channels-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/classical-obfuscation-of-quantum-channels-new-evidence-in</guid>
+      <pubDate>Fri, 25 Dec 2026 20:17:33 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Classical Obfuscation of Quantum Channels: New Evidence in Quantum &amp; Physics: We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41419v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Automating Coherent-Error Compensation with a Learned: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/automating-coherent-error-compensation-with-a-learned-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/automating-coherent-error-compensation-with-a-learned-new</guid>
+      <pubDate>Fri, 25 Dec 2026 20:17:33 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Automating Coherent-Error Compensation with a Learned: New Evidence in Quantum &amp; Physics: Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41425v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Quantum optics with native excitations of a quantum magnet: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/quantum-optics-with-native-excitations-of-a-quantum-magnet-new</link>
