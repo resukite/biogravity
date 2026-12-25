@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/quantum-optics-with-native-excitations-of-a-quantum-magnet-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:42:54.568Z</news:publication_date>
+      <news:title>Quantum optics with native excitations of a quantum magnet: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/nonlinearity-induced-active-cooling-new-evidence-in-biophysics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:42:54.548Z</news:publication_date>
+      <news:title>Nonlinearity-induced active cooling: New Evidence in Biophysics &amp; Genomics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/coherence-induced-entanglement-in-ideal-dicke-new-evidence-in</loc>
     <news:news>
       <news:publication>
