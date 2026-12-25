@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T09:34:09.095Z",
-  "totalUrls": 352,
+  "updatedAt": "2026-12-25T09:37:16.096Z",
+  "totalUrls": 358,
   "indexedCount": 112,
-  "notIndexedCount": 240,
-  "indexedPercentage": "31.8%",
-  "pushedToIndexingCount": 240,
+  "notIndexedCount": 246,
+  "indexedPercentage": "31.3%",
+  "pushedToIndexingCount": 246,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/coherence-induced-entanglement-in-ideal-dicke-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-25T09:37:15.408Z"
+    },
+    {
+      "url": "https://biogravity.space/news/real-time-dynamic-decoding-for-fast-transversal-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-25T09:37:15.408Z"
+    },
+    {
+      "url": "https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-25T09:37:15.408Z"
+    },
+    {
+      "url": "https://biogravity.space/news/turbulent-magnetic-decay-at-low-reynolds-numbers-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-25T09:37:15.408Z"
+    },
+    {
+      "url": "https://biogravity.space/news/clogging-free-particle-separation-in-a-deterministic-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-25T09:37:15.408Z"
+    },
+    {
+      "url": "https://biogravity.space/news/classical-simulation-of-quantum-annealing-via-coherent-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-25T09:37:15.408Z"
     },
     {
       "url": "https://biogravity.space/news/explicit-logarithmic-depth-block-encodings-of-the-new-evidence",
