@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Fri, 25 Dec 2026 09:37:16 GMT  
-> **Total Canonical Pages**: 358  
-> **Google Indexation Progress**: **31.3%** (112 indexed / 246 in queue)  
+> **Automated Cloud Run**: Sat, 26 Dec 2026 09:11:17 GMT  
+> **Total Canonical Pages**: 366  
+> **Google Indexation Progress**: **30.6%** (112 indexed / 254 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 246 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 254 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,14 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/flame-wall-interaction-of-lean-hydrogen-flames-in-new-evidence`](https://biogravity.space/news/flame-wall-interaction-of-lean-hydrogen-flames-in-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/particle-based-partial-transpose-and-negativity-for-new-evidence`](https://biogravity.space/news/particle-based-partial-transpose-and-negativity-for-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/classifying-transversal-non-clifford-gates-on-quantum-new`](https://biogravity.space/news/classifying-transversal-non-clifford-gates-on-quantum-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/continuous-symmetry-breaking-and-multi-partite-new-evidence-in`](https://biogravity.space/news/continuous-symmetry-breaking-and-multi-partite-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/classical-obfuscation-of-quantum-channels-new-evidence-in`](https://biogravity.space/news/classical-obfuscation-of-quantum-channels-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/automating-coherent-error-compensation-with-a-learned-new`](https://biogravity.space/news/automating-coherent-error-compensation-with-a-learned-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/quantum-optics-with-native-excitations-of-a-quantum-magnet-new`](https://biogravity.space/news/quantum-optics-with-native-excitations-of-a-quantum-magnet-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
+| [`/news/nonlinearity-induced-active-cooling-new-evidence-in-biophysics`](https://biogravity.space/news/nonlinearity-induced-active-cooling-new-evidence-in-biophysics) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-26 |
 | [`/news/coherence-induced-entanglement-in-ideal-dicke-new-evidence-in`](https://biogravity.space/news/coherence-induced-entanglement-in-ideal-dicke-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-25 |
 | [`/news/real-time-dynamic-decoding-for-fast-transversal-new-evidence-in`](https://biogravity.space/news/real-time-dynamic-decoding-for-fast-transversal-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-25 |
 | [`/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence`](https://biogravity.space/news/where-does-the-charge-go-encrypted-quantum-cloning-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-25 |
