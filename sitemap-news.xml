@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/flame-wall-interaction-of-lean-hydrogen-flames-in-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:10:00.348Z</news:publication_date>
+      <news:title>Flame-Wall Interaction of Lean Hydrogen Flames in: New Evidence in Biophysics &amp; Genomics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/particle-based-partial-transpose-and-negativity-for-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:10:00.331Z</news:publication_date>
+      <news:title>Particle-based partial transpose and negativity for: New Evidence in Earth &amp; Geology</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/classifying-transversal-non-clifford-gates-on-quantum-new</loc>
     <news:news>
       <news:publication>
