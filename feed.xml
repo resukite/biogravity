@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:10:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:00:23 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Superquadratic Quantum Speedup in the Random Oracle Model: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/superquadratic-quantum-speedup-in-the-random-oracle-model-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/superquadratic-quantum-speedup-in-the-random-oracle-model-new</guid>
+      <pubDate>Sat, 26 Dec 2026 17:00:18 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Superquadratic Quantum Speedup in the Random Oracle Model: New Evidence in Quantum &amp; Physics: We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41299v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Conditional Entanglement of Mutual Information is: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/conditional-entanglement-of-mutual-information-is-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/conditional-entanglement-of-mutual-information-is-new-evidence</guid>
+      <pubDate>Sat, 26 Dec 2026 17:00:18 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Conditional Entanglement of Mutual Information is: New Evidence in Quantum &amp; Physics: Let $T$ denote half the trace-norm distance from a bipartite state $ρ$ to the separable set. We prove that the conditional entanglement of mutual information in bits satisfies $E_I(ρ)\ge T^2/\ln 2$. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41308v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Flame-Wall Interaction of Lean Hydrogen Flames in: New Evidence in Biophysics &amp; Genomics</title>
       <link>https://biogravity.space/news/flame-wall-interaction-of-lean-hydrogen-flames-in-new-evidence</link>
