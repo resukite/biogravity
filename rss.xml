@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:37:05 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Advective balance in axisymmetric vortex rings:: New Evidence in Biophysics &amp; Genomics</title>
+      <link>https://biogravity.space/news/advective-balance-in-axisymmetric-vortex-rings-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/advective-balance-in-axisymmetric-vortex-rings-new-evidence-in</guid>
+      <pubDate>Sun, 27 Dec 2026 21:37:00 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Advective balance in axisymmetric vortex rings:: New Evidence in Biophysics &amp; Genomics: The reduced vorticity of a steadily translating, swirl-free axisymmetric Euler vortex can be prescribed as a function of the Stokes streamfunction through exact cancellation of nonlinear transport. We develop a global representation of this equilibrium problem using the five-dimensional Newtonian potential and a Gegenbauer spectral expansion, allowing the rotational core, exterior potential flow and translation speed to be determined simultaneously. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41180v1).</description>
+      <category>Biophysics &amp; Genomics</category>
+    </item>
+    <item>
+      <title>TimeLeap: Towards Real-Time Decoding of Atom Loss: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/timeleap-towards-real-time-decoding-of-atom-loss-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/timeleap-towards-real-time-decoding-of-atom-loss-new-evidence-in</guid>
+      <pubDate>Sun, 27 Dec 2026 21:37:00 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>TimeLeap: Towards Real-Time Decoding of Atom Loss: New Evidence in Quantum &amp; Physics: Atom loss in neutral-atom quantum computers introduces correlated errors. Loss is detected only at readout, potentially after a significant delay and without revealing when it occurred, complicating real-time quantum error correction. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41187v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Ancilla-assisted framework for frequency-encoded: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/ancilla-assisted-framework-for-frequency-encoded-new-evidence-in</link>
