@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/learning-to-predict-subsurface-quantities-of-interest-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:39:39.326Z</news:publication_date>
+      <news:title>Learning to Predict Subsurface Quantities of Interest: New Evidence in Earth &amp; Geology</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/deterministic-nonlinear-optics-in-the-two-mode-rabi-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:39:39.304Z</news:publication_date>
+      <news:title>Deterministic nonlinear optics in the two-mode Rabi: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/bandwidth-overshoot-in-quantum-feature-maps-under-new-evidence</loc>
     <news:news>
       <news:publication>

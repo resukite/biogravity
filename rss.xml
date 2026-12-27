@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:57:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:39:43 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Learning to Predict Subsurface Quantities of Interest: New Evidence in Earth &amp; Geology</title>
+      <link>https://biogravity.space/news/learning-to-predict-subsurface-quantities-of-interest-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/learning-to-predict-subsurface-quantities-of-interest-new</guid>
+      <pubDate>Sun, 27 Dec 2026 09:39:39 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Learning to Predict Subsurface Quantities of Interest: New Evidence in Earth &amp; Geology: Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties. Direct prediction of these QoIs is challenging because their evolution depends on information that is not contained in their instantaneous values. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41216v1).</description>
+      <category>Earth &amp; Geology</category>
+    </item>
+    <item>
+      <title>Deterministic nonlinear optics in the two-mode Rabi: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/deterministic-nonlinear-optics-in-the-two-mode-rabi-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/deterministic-nonlinear-optics-in-the-two-mode-rabi-new-evidence</guid>
+      <pubDate>Sun, 27 Dec 2026 09:39:39 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Deterministic nonlinear optics in the two-mode Rabi: New Evidence in Quantum &amp; Physics: Avoided crossings are central to understanding the Quantum Rabi Model and its generalizations in the ultrastrong coupling regime, where a wide variety of nonlinear optical phenomena emerge in the single- and few-photon limit. Such avoided crossings intrinsically involve treating nearly degenerate energy levels. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41250v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Bandwidth Overshoot in Quantum Feature Maps Under: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/bandwidth-overshoot-in-quantum-feature-maps-under-new-evidence</link>
