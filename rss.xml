@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:39:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:32:04 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ancilla-assisted framework for frequency-encoded: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/ancilla-assisted-framework-for-frequency-encoded-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/ancilla-assisted-framework-for-frequency-encoded-new-evidence-in</guid>
+      <pubDate>Sun, 27 Dec 2026 17:31:58 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Ancilla-assisted framework for frequency-encoded: New Evidence in Quantum &amp; Physics: Frequency-encoded photonic systems offer a natural route to high-dimensional quantum information processing, but measurements of coherence between frequency bins often require fast modulation or time-resolved detection, together with a stable timing reference to avoid effective dephasing in the frequency-bin basis. In this work, we develop an ancilla-assisted framework for dephasing-free frequency measurements, in which the measurement is programmed by a reference optical field that shares the signal&apos;s phase evolution and is implemented using linear optics and time- and frequency-non-resolving detectors. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41202v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Hiding and Revealing Spatial Bath Correlations in: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/hiding-and-revealing-spatial-bath-correlations-in-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/hiding-and-revealing-spatial-bath-correlations-in-new-evidence</guid>
+      <pubDate>Sun, 27 Dec 2026 17:31:58 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Hiding and Revealing Spatial Bath Correlations in: New Evidence in Quantum &amp; Physics: Spatial bath correlations govern path coherence and are often probed at two sites. In networks with real hopping, a local electron-addition spectrum is blind to all vibrational correlations between accessible arms if and only if interference cancels bare interarm transfer at all times. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.41205v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Learning to Predict Subsurface Quantities of Interest: New Evidence in Earth &amp; Geology</title>
       <link>https://biogravity.space/news/learning-to-predict-subsurface-quantities-of-interest-new</link>
