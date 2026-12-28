@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Sun, 27 Dec 2026 09:34:13 GMT  
-> **Total Canonical Pages**: 372  
-> **Google Indexation Progress**: **30.1%** (112 indexed / 260 in queue)  
+> **Automated Cloud Run**: Mon, 28 Dec 2026 10:29:57 GMT  
+> **Total Canonical Pages**: 379  
+> **Google Indexation Progress**: **29.6%** (112 indexed / 267 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 260 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 267 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,13 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/pulsed-optical-gating-of-a-semiconductor-quantum-dot-new`](https://biogravity.space/news/pulsed-optical-gating-of-a-semiconductor-quantum-dot-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
+| [`/news/advective-balance-in-axisymmetric-vortex-rings-new-evidence-in`](https://biogravity.space/news/advective-balance-in-axisymmetric-vortex-rings-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
+| [`/news/timeleap-towards-real-time-decoding-of-atom-loss-new-evidence-in`](https://biogravity.space/news/timeleap-towards-real-time-decoding-of-atom-loss-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
+| [`/news/ancilla-assisted-framework-for-frequency-encoded-new-evidence-in`](https://biogravity.space/news/ancilla-assisted-framework-for-frequency-encoded-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
+| [`/news/hiding-and-revealing-spatial-bath-correlations-in-new-evidence`](https://biogravity.space/news/hiding-and-revealing-spatial-bath-correlations-in-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
+| [`/news/learning-to-predict-subsurface-quantities-of-interest-new`](https://biogravity.space/news/learning-to-predict-subsurface-quantities-of-interest-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
+| [`/news/deterministic-nonlinear-optics-in-the-two-mode-rabi-new-evidence`](https://biogravity.space/news/deterministic-nonlinear-optics-in-the-two-mode-rabi-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
 | [`/news/bandwidth-overshoot-in-quantum-feature-maps-under-new-evidence`](https://biogravity.space/news/bandwidth-overshoot-in-quantum-feature-maps-under-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-27 |
 | [`/news/and-spacetime-emerges-as-already-being-new-evidence-in-quantum`](https://biogravity.space/news/and-spacetime-emerges-as-already-being-new-evidence-in-quantum) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-27 |
 | [`/news/quantum-theory-from-correlations-new-evidence-in-quantum-physics`](https://biogravity.space/news/quantum-theory-from-correlations-new-evidence-in-quantum-physics) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-27 |
