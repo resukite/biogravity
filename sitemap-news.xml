@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:38:12.107Z</news:publication_date>
+      <news:title>Molecular Dynamics with Universal Hamiltonian Flow: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/new-exactly-solvable-model-of-a-linear-harmonic-new-evidence-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:38:12.089Z</news:publication_date>
+      <news:title>New Exactly Solvable Model of a Linear Harmonic: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/arbitrated-quantum-digital-signature-based-on-a-secret-new</loc>
     <news:news>
       <news:publication>

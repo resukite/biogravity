@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=6002657309</image:loc>
+      <image:title>Molecular Dynamics with Universal Hamiltonian Flow: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/new-exactly-solvable-model-of-a-linear-harmonic-new-evidence-in</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=12908530313</image:loc>
+      <image:title>New Exactly Solvable Model of a Linear Harmonic: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/arbitrated-quantum-digital-signature-based-on-a-secret-new</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
