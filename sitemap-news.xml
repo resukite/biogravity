@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://biogravity.space/news/arbitrated-quantum-digital-signature-based-on-a-secret-new</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:02:12.770Z</news:publication_date>
+      <news:title>Arbitrated quantum digital signature based on a secret: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/bigger-polygons-better-holography-qudit-new-evidence-in-quantum</loc>
+    <news:news>
+      <news:publication>
+        <news:name>BioGravity Live Science Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:02:12.752Z</news:publication_date>
+      <news:title>Bigger Polygons, Better Holography: Qudit: New Evidence in Quantum &amp; Physics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/pulsed-optical-gating-of-a-semiconductor-quantum-dot-new</loc>
     <news:news>
       <news:publication>
