@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T10:09:18.793Z",
-  "totalUrls": 379,
+  "updatedAt": "2026-12-30T10:00:34.706Z",
+  "totalUrls": 385,
   "indexedCount": 112,
-  "notIndexedCount": 267,
-  "indexedPercentage": "29.6%",
-  "pushedToIndexingCount": 267,
+  "notIndexedCount": 273,
+  "indexedPercentage": "29.1%",
+  "pushedToIndexingCount": 273,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/active-learning-of-macromolecular-free-energy-landscapes-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-30T10:00:33.985Z"
+    },
+    {
+      "url": "https://biogravity.space/news/hamiltonian-engineering-on-rydberg-atom-arrays-with-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-30T10:00:33.985Z"
+    },
+    {
+      "url": "https://biogravity.space/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-30T10:00:33.985Z"
+    },
+    {
+      "url": "https://biogravity.space/news/new-exactly-solvable-model-of-a-linear-harmonic-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-30T10:00:33.985Z"
+    },
+    {
+      "url": "https://biogravity.space/news/arbitrated-quantum-digital-signature-based-on-a-secret-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-30T10:00:33.985Z"
+    },
+    {
+      "url": "https://biogravity.space/news/bigger-polygons-better-holography-qudit-new-evidence-in-quantum",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-30T10:00:33.985Z"
     },
     {
       "url": "https://biogravity.space/news/pulsed-optical-gating-of-a-semiconductor-quantum-dot-new",

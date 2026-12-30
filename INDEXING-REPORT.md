@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Tue, 29 Dec 2026 10:09:18 GMT  
-> **Total Canonical Pages**: 379  
-> **Google Indexation Progress**: **29.6%** (112 indexed / 267 in queue)  
+> **Automated Cloud Run**: Wed, 30 Dec 2026 10:00:34 GMT  
+> **Total Canonical Pages**: 385  
+> **Google Indexation Progress**: **29.1%** (112 indexed / 273 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 267 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 273 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,12 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/active-learning-of-macromolecular-free-energy-landscapes-new`](https://biogravity.space/news/active-learning-of-macromolecular-free-energy-landscapes-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
+| [`/news/hamiltonian-engineering-on-rydberg-atom-arrays-with-new-evidence`](https://biogravity.space/news/hamiltonian-engineering-on-rydberg-atom-arrays-with-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
+| [`/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence`](https://biogravity.space/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
+| [`/news/new-exactly-solvable-model-of-a-linear-harmonic-new-evidence-in`](https://biogravity.space/news/new-exactly-solvable-model-of-a-linear-harmonic-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
+| [`/news/arbitrated-quantum-digital-signature-based-on-a-secret-new`](https://biogravity.space/news/arbitrated-quantum-digital-signature-based-on-a-secret-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
+| [`/news/bigger-polygons-better-holography-qudit-new-evidence-in-quantum`](https://biogravity.space/news/bigger-polygons-better-holography-qudit-new-evidence-in-quantum) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
 | [`/news/pulsed-optical-gating-of-a-semiconductor-quantum-dot-new`](https://biogravity.space/news/pulsed-optical-gating-of-a-semiconductor-quantum-dot-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
 | [`/news/advective-balance-in-axisymmetric-vortex-rings-new-evidence-in`](https://biogravity.space/news/advective-balance-in-axisymmetric-vortex-rings-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
 | [`/news/timeleap-towards-real-time-decoding-of-atom-loss-new-evidence-in`](https://biogravity.space/news/timeleap-towards-real-time-decoding-of-atom-loss-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-28 |
