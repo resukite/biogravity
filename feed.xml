@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:50:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:14:41 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quantum Simulation of Heavy Element Chemistry with the: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/quantum-simulation-of-heavy-element-chemistry-with-the-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/quantum-simulation-of-heavy-element-chemistry-with-the-new</guid>
+      <pubDate>Wed, 30 Dec 2026 13:14:37 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Quantum Simulation of Heavy Element Chemistry with the: New Evidence in Quantum &amp; Physics: Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.47183v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Bound states and non-Hermitian skin effects on: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/bound-states-and-non-hermitian-skin-effects-on-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/bound-states-and-non-hermitian-skin-effects-on-new-evidence-in</guid>
+      <pubDate>Wed, 30 Dec 2026 13:14:37 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Bound states and non-Hermitian skin effects on: New Evidence in Quantum &amp; Physics: Crystalline defects are ubiquitous in real materials. Yet their role in non-Hermitian (NH) systems remains largely unexplored. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.47185v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Active Learning of Macromolecular Free-Energy Landscapes: New Evidence in Space &amp; Astronomy</title>
       <link>https://biogravity.space/news/active-learning-of-macromolecular-free-energy-landscapes-new</link>
