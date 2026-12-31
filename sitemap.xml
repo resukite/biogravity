@@ -98,6 +98,26 @@
 
   <!-- Live Science Dispatches (Google Discover & News Priority) -->
   <url>
+    <loc>https://biogravity.space/news/full-diagonal-clifford-hierarchy-for-any-new-evidence-in-quantum</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=1442956557</image:loc>
+      <image:title>Full Diagonal Clifford Hierarchy for Any: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://biogravity.space/news/azimuthal-hanbury-brown-twiss-effect-new-evidence-in-quantum</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&amp;fit=crop&amp;w=1600&amp;h=900&amp;q=85&amp;hsh=15781608686</image:loc>
+      <image:title>Azimuthal Hanbury Brown--Twiss effect: New Evidence in Quantum &amp; Physics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://biogravity.space/news/query-optimal-simulation-of-non-unitary-dynamics-with-new</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
