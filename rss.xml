@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:56:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:26:23 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Query-Optimal Simulation of Non-Unitary Dynamics with: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/query-optimal-simulation-of-non-unitary-dynamics-with-new</link>
+      <guid isPermaLink="true">https://biogravity.space/news/query-optimal-simulation-of-non-unitary-dynamics-with-new</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:19 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Query-Optimal Simulation of Non-Unitary Dynamics with: New Evidence in Quantum &amp; Physics: Real-time evolution $e^{-iHT}$ and imaginary-time evolution $e^{-KT}$ each admit efficient quantum algorithms. Can a single circuit simulate $e^{-(iH+K)T}$ while retaining their individual query complexities when $H$ and $K$ do not commute? Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.47144v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Page entanglement without ergodicity: exact results: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/page-entanglement-without-ergodicity-exact-results-new-evidence</link>
+      <guid isPermaLink="true">https://biogravity.space/news/page-entanglement-without-ergodicity-exact-results-new-evidence</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:19 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Page entanglement without ergodicity: exact results: New Evidence in Quantum &amp; Physics: In this work, we compute the entanglement of random non-ergodic fractal states, extending the results of [Phys. For sparse random pure states, which are random on a support of $N^D$ out of $N$ configurations, and a generic bipartition, $N_A = N^{1/s}$, the state is almost maximally entangled, as Haar-random states, for $D &amp;gt; 1/s$, i.e. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.47155v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>TESS Eclipsing Binary Stars. II. 50,000+ Eclipsing: New Evidence in Space &amp; Astronomy</title>
       <link>https://biogravity.space/news/tess-eclipsing-binary-stars-ii-50-000-eclipsing-new-evidence-in</link>
