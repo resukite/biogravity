@@ -1,13 +1,13 @@
 # 🛰️ BioGravity Cloud Indexing Health Report
 
-> **Automated Cloud Run**: Wed, 30 Dec 2026 10:00:34 GMT  
-> **Total Canonical Pages**: 385  
-> **Google Indexation Progress**: **29.1%** (112 indexed / 273 in queue)  
+> **Automated Cloud Run**: Thu, 31 Dec 2026 09:55:22 GMT  
+> **Total Canonical Pages**: 393  
+> **Google Indexation Progress**: **28.5%** (112 indexed / 281 in queue)  
 > **Status**: ⚡ **Active Cloud Indexing Push Active**
 
 ## 🚀 Today's Indexing Actions
 
-- **Pushed to IndexNow (Bing/Yandex/Partners)**: 273 URLs
+- **Pushed to IndexNow (Bing/Yandex/Partners)**: 281 URLs
 - **Google Search Console Sitemap Ping**: Synchronized `sitemap.xml`
 - **Next Scheduled Run**: Automatically executes tomorrow at 03:00 UTC in GitHub Actions Cloud.
 
@@ -28,6 +28,14 @@
 | [`/molecular-biology-research`](https://biogravity.space/molecular-biology-research) | ✅ INDEXED | Discovered / Pending crawl | Today |
 | [`/microgravity-effects-on-human-body`](https://biogravity.space/microgravity-effects-on-human-body) | ✅ INDEXED | Submitted and indexed | 2026-11-08 |
 | [`/sitemap`](https://biogravity.space/sitemap) | ✅ INDEXED | Submitted and indexed | 2026-11-01 |
+| [`/news/full-diagonal-clifford-hierarchy-for-any-new-evidence-in-quantum`](https://biogravity.space/news/full-diagonal-clifford-hierarchy-for-any-new-evidence-in-quantum) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/azimuthal-hanbury-brown-twiss-effect-new-evidence-in-quantum`](https://biogravity.space/news/azimuthal-hanbury-brown-twiss-effect-new-evidence-in-quantum) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/query-optimal-simulation-of-non-unitary-dynamics-with-new`](https://biogravity.space/news/query-optimal-simulation-of-non-unitary-dynamics-with-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/page-entanglement-without-ergodicity-exact-results-new-evidence`](https://biogravity.space/news/page-entanglement-without-ergodicity-exact-results-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/tess-eclipsing-binary-stars-ii-50-000-eclipsing-new-evidence-in`](https://biogravity.space/news/tess-eclipsing-binary-stars-ii-50-000-eclipsing-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/new-characterization-of-the-minimum-distance-of-new-evidence-in`](https://biogravity.space/news/new-characterization-of-the-minimum-distance-of-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/quantum-simulation-of-heavy-element-chemistry-with-the-new`](https://biogravity.space/news/quantum-simulation-of-heavy-element-chemistry-with-the-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
+| [`/news/bound-states-and-non-hermitian-skin-effects-on-new-evidence-in`](https://biogravity.space/news/bound-states-and-non-hermitian-skin-effects-on-new-evidence-in) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-31 |
 | [`/news/active-learning-of-macromolecular-free-energy-landscapes-new`](https://biogravity.space/news/active-learning-of-macromolecular-free-energy-landscapes-new) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
 | [`/news/hamiltonian-engineering-on-rydberg-atom-arrays-with-new-evidence`](https://biogravity.space/news/hamiltonian-engineering-on-rydberg-atom-arrays-with-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |
 | [`/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence`](https://biogravity.space/news/molecular-dynamics-with-universal-hamiltonian-flow-new-evidence) | ⏳ QUEUED | Discovered - newly submitted | 2026-12-30 |

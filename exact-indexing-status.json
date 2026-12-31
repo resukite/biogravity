@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T10:00:34.706Z",
-  "totalUrls": 385,
+  "updatedAt": "2026-12-31T09:55:22.342Z",
+  "totalUrls": 393,
   "indexedCount": 112,
-  "notIndexedCount": 273,
-  "indexedPercentage": "29.1%",
-  "pushedToIndexingCount": 273,
+  "notIndexedCount": 281,
+  "indexedPercentage": "28.5%",
+  "pushedToIndexingCount": 281,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,54 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/full-diagonal-clifford-hierarchy-for-any-new-evidence-in-quantum",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/azimuthal-hanbury-brown-twiss-effect-new-evidence-in-quantum",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/query-optimal-simulation-of-non-unitary-dynamics-with-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/page-entanglement-without-ergodicity-exact-results-new-evidence",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/tess-eclipsing-binary-stars-ii-50-000-eclipsing-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/new-characterization-of-the-minimum-distance-of-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/quantum-simulation-of-heavy-element-chemistry-with-the-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
+    },
+    {
+      "url": "https://biogravity.space/news/bound-states-and-non-hermitian-skin-effects-on-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2026-12-31T09:55:21.758Z"
     },
     {
       "url": "https://biogravity.space/news/active-learning-of-macromolecular-free-energy-landscapes-new",
