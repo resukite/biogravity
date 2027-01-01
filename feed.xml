@@ -5,8 +5,26 @@
     <link>https://biogravity.space/</link>
     <description>Live open-access science dispatches and peer-reviewed research monographs across Quantum Biology, Space Medicine, and Deep Physical Sciences.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:21:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:07:16 GMT</lastBuildDate>
     <atom:link href="https://biogravity.space/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Supervised extrapolation of quantum many-body: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/supervised-extrapolation-of-quantum-many-body-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/supervised-extrapolation-of-quantum-many-body-new-evidence-in</guid>
+      <pubDate>Fri, 01 Jan 2027 19:07:12 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Supervised extrapolation of quantum many-body: New Evidence in Quantum &amp; Physics: Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.51148v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Nonclassicality and noise-induced coherences in: New Evidence in Quantum &amp; Physics</title>
+      <link>https://biogravity.space/news/nonclassicality-and-noise-induced-coherences-in-new-evidence-in</link>
+      <guid isPermaLink="true">https://biogravity.space/news/nonclassicality-and-noise-induced-coherences-in-new-evidence-in</guid>
+      <pubDate>Fri, 01 Jan 2027 19:07:12 GMT</pubDate>
+      <dc:creator>BioGravity Science Bureau</dc:creator>
+      <description>Nonclassicality and noise-induced coherences in: New Evidence in Quantum &amp; Physics: Noise-induced coherences (NICs) represent departures from classical kinetics between energy eigenstates, but it remains unclear when they represent nonclassical molecular motion. We address this question through a combined vibronic and phase-space analysis of the two-state, two-mode (2S2M) model of retinal photoisomerization, considering both impulsive Franck--Condon excitation and continuous excitation by incoherent light. Published via arXiv Open Science Wire (https://arxiv.org/abs/2612.51159v1).</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
     <item>
       <title>Data analytics via quantum optimization algorithms: New Evidence in Quantum &amp; Physics</title>
       <link>https://biogravity.space/news/data-analytics-via-quantum-optimization-algorithms-new-evidence</link>
