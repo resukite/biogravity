@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T10:24:00.490Z",
-  "totalUrls": 399,
+  "updatedAt": "2027-01-02T09:42:18.773Z",
+  "totalUrls": 405,
   "indexedCount": 112,
-  "notIndexedCount": 287,
-  "indexedPercentage": "28.1%",
-  "pushedToIndexingCount": 287,
+  "notIndexedCount": 293,
+  "indexedPercentage": "27.7%",
+  "pushedToIndexingCount": 293,
   "allFullyIndexed": false,
   "results": [
     {
@@ -94,6 +94,42 @@
       "verdict": "PASS",
       "coverage": "Submitted and indexed",
       "lastChecked": "2026-11-01T14:45:04.867Z"
+    },
+    {
+      "url": "https://biogravity.space/news/violation-of-classical-inequalities-in-space-and-time-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2027-01-02T09:42:17.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/optimal-fermionic-overlap-estimation-without-classical-new",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2027-01-02T09:42:17.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/brightness-distribution-of-faint-trans-neptunian-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2027-01-02T09:42:17.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/zero-sum-characterization-of-conference-key-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2027-01-02T09:42:17.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/supervised-extrapolation-of-quantum-many-body-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2027-01-02T09:42:17.566Z"
+    },
+    {
+      "url": "https://biogravity.space/news/nonclassicality-and-noise-induced-coherences-in-new-evidence-in",
+      "status": "NOT_INDEXED",
+      "coverage": "Discovered - newly submitted",
+      "lastChecked": "2027-01-02T09:42:17.566Z"
     },
     {
       "url": "https://biogravity.space/news/data-analytics-via-quantum-optimization-algorithms-new-evidence",
